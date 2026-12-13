@@ -1,0 +1,3520 @@
+{
+  "note": "Built-in clips are neural synthesized voices, not a recording of a person. Regenerate with these exact voice names. Do not use browser speechSynthesis.",
+  "voices": {
+    "en-US": "en-US-AndrewNeural",
+    "en-GB": "en-GB-RyanNeural",
+    "zh-CN": "zh-CN-YunxiNeural"
+  },
+  "clips": [
+    {
+      "id": "fit-interest::q::en::us",
+      "part": "fit-interest::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "My main interest is how wheat protein composition influences gluten functionality and end-use quality. I would like to connect molecular evidence with measurements that are useful for wheat quality evaluation.",
+      "file": "audio/fit-interest__q__en__us.mp3",
+      "duration": 11.28
+    },
+    {
+      "id": "fit-interest::q::en::uk",
+      "part": "fit-interest::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "My main interest is how wheat protein composition influences gluten functionality and end-use quality. I would like to connect molecular evidence with measurements that are useful for wheat quality evaluation.",
+      "file": "audio/fit-interest__q__en__uk.mp3",
+      "duration": 12.216
+    },
+    {
+      "id": "fit-interest::q::zh",
+      "part": "fit-interest::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我的主要兴趣是小麦蛋白组成如何影响面筋功能和终端产品品质。我希望把分子层面的证据与适用于小麦品质评价的测量指标联系起来。",
+      "file": "audio/fit-interest__q__zh.mp3",
+      "duration": 12.144
+    },
+    {
+      "id": "fit-return::q::en::us",
+      "part": "fit-return::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "After 2023, I still wanted to do research, so I explored neuroscience at Peking University. I wanted to help people with mental health problems. But after about six months, I found it quite challenging and started thinking about what suited me best. Later, I was tutoring secondary school students part-time, and I also started running and hiking. I became more aware of how important food and nutrition are for our health. That made me want to return to cereal science, build on my previous research, and work on healthier foods.",
+      "file": "audio/fit-return__q__en__us.mp3",
+      "duration": 30.6
+    },
+    {
+      "id": "fit-return::q::en::uk",
+      "part": "fit-return::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "After 2023, I still wanted to do research, so I explored neuroscience at Peking University. I wanted to help people with mental health problems. But after about six months, I found it quite challenging and started thinking about what suited me best. Later, I was tutoring secondary school students part-time, and I also started running and hiking. I became more aware of how important food and nutrition are for our health. That made me want to return to cereal science, build on my previous research, and work on healthier foods.",
+      "file": "audio/fit-return__q__en__uk.mp3",
+      "duration": 34.896
+    },
+    {
+      "id": "fit-return::q::zh",
+      "part": "fit-return::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "2023年以后，我仍然想从事科研，因此去了北京大学接触脑科学研究。我希望帮助有心理健康问题的人。但学习了大约半年后，我发现这个领域对我来说很有挑战，于是开始思考什么方向更适合自己。后来，我兼职给中学生辅导课程，也开始跑步和爬山。我逐渐意识到食物和营养对我们的健康非常重要。这让我想重新回到谷物科学，在以往研究的基础上继续深入，研究更健康的食品。",
+      "file": "audio/fit-return__q__zh.mp3",
+      "duration": 34.752
+    },
+    {
+      "id": "open-full::q::en::us",
+      "part": "open-full::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Thank you for meeting with me, Professor Islam. I’ve prepared a short presentation about my research experience and some ideas related to your work on wheat quality. Would it be okay if I shared my screen and walked you through it? It should take about 15 minutes. Please feel free to ask questions at any point.",
+      "file": "audio/open-full__q__en__us.mp3",
+      "duration": 16.848
+    },
+    {
+      "id": "open-full::q::en::uk",
+      "part": "open-full::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Thank you for meeting with me, Professor Islam. I’ve prepared a short presentation about my research experience and some ideas related to your work on wheat quality. Would it be okay if I shared my screen and walked you through it? It should take about 15 minutes. Please feel free to ask questions at any point.",
+      "file": "audio/open-full__q__en__uk.mp3",
+      "duration": 20.328
+    },
+    {
+      "id": "open-full::q::zh",
+      "part": "open-full::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "感谢您与我见面，Islam教授。我准备了一份简短的演示，介绍我的科研经历，以及一些与您小麦品质研究相关的想法。我可以共享屏幕，带您看一下吗？大约需要15分钟。您可以随时提问。",
+      "file": "audio/open-full__q__zh.mp3",
+      "duration": 17.304
+    },
+    {
+      "id": "open-slides::q::en::us",
+      "part": "open-slides::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Can you see my slides clearly? I’ll start with a brief introduction, then discuss my previous research, and finish with some potential research directions for my PhD.",
+      "file": "audio/open-slides__q__en__us.mp3",
+      "duration": 9.48
+    },
+    {
+      "id": "open-slides::q::en::uk",
+      "part": "open-slides::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Can you see my slides clearly? I’ll start with a brief introduction, then discuss my previous research, and finish with some potential research directions for my PhD.",
+      "file": "audio/open-slides__q__en__uk.mp3",
+      "duration": 10.968
+    },
+    {
+      "id": "open-slides::q::zh",
+      "part": "open-slides::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您能清楚地看到我的幻灯片吗？我会先做一个简短的自我介绍，然后介绍以前的研究，最后分享一些可能的博士研究方向。",
+      "file": "audio/open-slides__q__zh.mp3",
+      "duration": 10.512
+    },
+    {
+      "id": "open-invite::q::en::us",
+      "part": "open-invite::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I’d be very interested to hear your thoughts on these ideas and how they might fit with your group’s current research priorities.",
+      "file": "audio/open-invite__q__en__us.mp3",
+      "duration": 6.312
+    },
+    {
+      "id": "open-invite::q::en::uk",
+      "part": "open-invite::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I’d be very interested to hear your thoughts on these ideas and how they might fit with your group’s current research priorities.",
+      "file": "audio/open-invite__q__en__uk.mp3",
+      "duration": 7.104
+    },
+    {
+      "id": "open-invite::q::zh",
+      "part": "open-invite::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我很希望听听您对这些想法的看法，以及它们如何与您课题组当前的研究重点相结合。",
+      "file": "audio/open-invite__q__zh.mp3",
+      "duration": 7.152
+    },
+    {
+      "id": "open-short::q::en::us",
+      "part": "open-short::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I’ve prepared a short presentation to introduce my research background. May I share my screen?",
+      "file": "audio/open-short__q__en__us.mp3",
+      "duration": 5.592
+    },
+    {
+      "id": "open-short::q::en::uk",
+      "part": "open-short::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I’ve prepared a short presentation to introduce my research background. May I share my screen?",
+      "file": "audio/open-short__q__en__uk.mp3",
+      "duration": 6.984
+    },
+    {
+      "id": "open-short::q::zh",
+      "part": "open-short::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我准备了一份简短的演示，介绍我的研究背景。我可以共享屏幕吗？",
+      "file": "audio/open-short__q__zh.mp3",
+      "duration": 6.336
+    },
+    {
+      "id": "talk-1::q::en::us",
+      "part": "talk-1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Thank you. I’d be very interested to hear your thoughts on the research ideas I presented. Which direction do you think would fit best with your group’s current work?",
+      "file": "audio/talk-1__q__en__us.mp3",
+      "duration": 8.304
+    },
+    {
+      "id": "talk-1::q::en::uk",
+      "part": "talk-1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Thank you. I’d be very interested to hear your thoughts on the research ideas I presented. Which direction do you think would fit best with your group’s current work?",
+      "file": "audio/talk-1__q__en__uk.mp3",
+      "duration": 10.608
+    },
+    {
+      "id": "talk-1::q::zh",
+      "part": "talk-1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "谢谢。我很想听听您对这些研究想法的看法。您认为哪个方向最适合课题组目前的研究？",
+      "file": "audio/talk-1__q__zh.mp3",
+      "duration": 9.192
+    },
+    {
+      "id": "talk-2::q::en::us",
+      "part": "talk-2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "That sounds interesting. What do you see as the main research question or challenge in that project?",
+      "file": "audio/talk-2__q__en__us.mp3",
+      "duration": 5.256
+    },
+    {
+      "id": "talk-2::q::en::uk",
+      "part": "talk-2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "That sounds interesting. What do you see as the main research question or challenge in that project?",
+      "file": "audio/talk-2__q__en__uk.mp3",
+      "duration": 6.744
+    },
+    {
+      "id": "talk-2::q::zh",
+      "part": "talk-2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "这个方向很有意思。您认为其中最主要的科学问题或挑战是什么？",
+      "file": "audio/talk-2__q__zh.mp3",
+      "duration": 6.792
+    },
+    {
+      "id": "talk-2b::q::en::us",
+      "part": "talk-2b::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "How could my experience with CLSM, FTIR and Raman contribute to that project?",
+      "file": "audio/talk-2b__q__en__us.mp3",
+      "duration": 5.304
+    },
+    {
+      "id": "talk-2b::q::en::uk",
+      "part": "talk-2b::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "How could my experience with CLSM, FTIR and Raman contribute to that project?",
+      "file": "audio/talk-2b__q__en__uk.mp3",
+      "duration": 6.312
+    },
+    {
+      "id": "talk-2b::q::zh",
+      "part": "talk-2b::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我的 CLSM、FTIR 和 Raman 经验可以如何为这个项目作出贡献？",
+      "file": "audio/talk-2b__q__zh.mp3",
+      "duration": 6.6
+    },
+    {
+      "id": "talk-3::q::en::us",
+      "part": "talk-3::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What would you expect a new PhD student to focus on during the first year?",
+      "file": "audio/talk-3__q__en__us.mp3",
+      "duration": 4.152
+    },
+    {
+      "id": "talk-3::q::en::uk",
+      "part": "talk-3::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What would you expect a new PhD student to focus on during the first year?",
+      "file": "audio/talk-3__q__en__uk.mp3",
+      "duration": 5.016
+    },
+    {
+      "id": "talk-3::q::zh",
+      "part": "talk-3::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您希望新博士生在第一年重点开展哪些工作？",
+      "file": "audio/talk-3__q__zh.mp3",
+      "duration": 4.656
+    },
+    {
+      "id": "talk-4::q::en::us",
+      "part": "talk-4::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Could you please explain that a little more? I’d like to make sure I understand your point correctly.",
+      "file": "audio/talk-4__q__en__us.mp3",
+      "duration": 4.896
+    },
+    {
+      "id": "talk-4::q::en::uk",
+      "part": "talk-4::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Could you please explain that a little more? I’d like to make sure I understand your point correctly.",
+      "file": "audio/talk-4__q__en__uk.mp3",
+      "duration": 6.288
+    },
+    {
+      "id": "talk-4::q::zh",
+      "part": "talk-4::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您可以再解释一下吗？我想确认自己正确理解了您的意思。",
+      "file": "audio/talk-4__q__zh.mp3",
+      "duration": 5.544
+    },
+    {
+      "id": "talk-5::q::en::us",
+      "part": "talk-5::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Thank you for explaining that. I’m very interested in the opportunity to work with your group. What would the next steps in the application process be?",
+      "file": "audio/talk-5__q__en__us.mp3",
+      "duration": 7.872
+    },
+    {
+      "id": "talk-5::q::en::uk",
+      "part": "talk-5::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Thank you for explaining that. I’m very interested in the opportunity to work with your group. What would the next steps in the application process be?",
+      "file": "audio/talk-5__q__en__uk.mp3",
+      "duration": 9.936
+    },
+    {
+      "id": "talk-5::q::zh",
+      "part": "talk-5::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "谢谢您的介绍。我很希望有机会加入您的课题组。申请的下一步是什么？",
+      "file": "audio/talk-5__q__zh.mp3",
+      "duration": 7.104
+    },
+    {
+      "id": "talk-m1::q::en::us",
+      "part": "talk-m1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Which research direction do you think would fit best with your group?",
+      "file": "audio/talk-m1__q__en__us.mp3",
+      "duration": 3.144
+    },
+    {
+      "id": "talk-m1::q::en::uk",
+      "part": "talk-m1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Which research direction do you think would fit best with your group?",
+      "file": "audio/talk-m1__q__en__uk.mp3",
+      "duration": 4.08
+    },
+    {
+      "id": "talk-m1::q::zh",
+      "part": "talk-m1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您认为哪个研究方向最适合您的课题组？",
+      "file": "audio/talk-m1__q__zh.mp3",
+      "duration": 4.2
+    },
+    {
+      "id": "talk-m2::q::en::us",
+      "part": "talk-m2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What would be the main challenge in that project?",
+      "file": "audio/talk-m2__q__en__us.mp3",
+      "duration": 2.544
+    },
+    {
+      "id": "talk-m2::q::en::uk",
+      "part": "talk-m2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What would be the main challenge in that project?",
+      "file": "audio/talk-m2__q__en__uk.mp3",
+      "duration": 3.24
+    },
+    {
+      "id": "talk-m2::q::zh",
+      "part": "talk-m2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "这个项目最主要的挑战是什么？",
+      "file": "audio/talk-m2__q__zh.mp3",
+      "duration": 3.12
+    },
+    {
+      "id": "q1::q::en::us",
+      "part": "q1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Tell me about yourself and your research background.",
+      "file": "audio/q1__q__en__us.mp3",
+      "duration": 2.952
+    },
+    {
+      "id": "q1::q::en::uk",
+      "part": "q1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Tell me about yourself and your research background.",
+      "file": "audio/q1__q__en__uk.mp3",
+      "duration": 3.6
+    },
+    {
+      "id": "q1::q::zh",
+      "part": "q1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "请介绍一下你自己和你的研究背景。",
+      "file": "audio/q1__q__zh.mp3",
+      "duration": 3.624
+    },
+    {
+      "id": "q1::a1::en::us",
+      "part": "q1::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Thank you for taking the time to meet with me, Dr. Islam. I completed my master's degree in Genetics at Capital Normal University in 2022. My research focused on wheat storage proteins and their effects on gluten properties and breadmaking quality. I was a co-first author of our study on the 1Ax1 glutenin subunit, and I carried out all of the experimental work. I also worked on wheat proteomics and starch-related projects. After a research assistant position at Peking University, I have been teaching biology and physics to middle-school students on a part-time basis since 2023. I am now looking for a PhD opportunity in cereal science and food quality, ideally starting in 2027.",
+      "file": "audio/q1__a1__en__us.mp3",
+      "duration": 42.192
+    },
+    {
+      "id": "q1::a1::en::uk",
+      "part": "q1::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Thank you for taking the time to meet with me, Dr. Islam. I completed my master's degree in Genetics at Capital Normal University in 2022. My research focused on wheat storage proteins and their effects on gluten properties and breadmaking quality. I was a co-first author of our study on the 1Ax1 glutenin subunit, and I carried out all of the experimental work. I also worked on wheat proteomics and starch-related projects. After a research assistant position at Peking University, I have been teaching biology and physics to middle-school students on a part-time basis since 2023. I am now looking for a PhD opportunity in cereal science and food quality, ideally starting in 2027.",
+      "file": "audio/q1__a1__en__uk.mp3",
+      "duration": 45.504
+    },
+    {
+      "id": "q1::a1::zh",
+      "part": "q1::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "感谢您抽出时间与我交流，Islam博士。我于2022年在首都师范大学获得遗传学硕士学位。我的研究主要关注小麦贮藏蛋白及其对面筋性质和面包制作品质的影响。在关于1Ax1谷蛋白亚基的研究中，我是共同第一作者，并完成了全部实验工作。我也参与过小麦蛋白组和淀粉相关项目。在北京大学担任研究助理之后，我自2023年以来一直兼职给初中学生教生物和物理。我现在希望获得谷物科学和食品品质方向的博士研究机会，理想情况下于2027年开始。",
+      "file": "audio/q1__a1__zh.mp3",
+      "duration": 41.496
+    },
+    {
+      "id": "q2::q::en::us",
+      "part": "q2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Could you walk me through your 1Ax1 study?",
+      "file": "audio/q2__q__en__us.mp3",
+      "duration": 2.328
+    },
+    {
+      "id": "q2::q::en::uk",
+      "part": "q2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Could you walk me through your 1Ax1 study?",
+      "file": "audio/q2__q__en__uk.mp3",
+      "duration": 3.312
+    },
+    {
+      "id": "q2::q::zh",
+      "part": "q2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你能介绍一下你的1Ax1研究吗？",
+      "file": "audio/q2__q__zh.mp3",
+      "duration": 3.408
+    },
+    {
+      "id": "q2::a1::en::us",
+      "part": "q2::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Our question was how the 1Ax1 high-molecular-weight glutenin subunit influences gluten properties and breadmaking quality. We compared a pair of wheat lines with allelic variation at the Glu-A1 locus. I carried out the experimental work. We combined functional measurements with confocal microscopy, FTIR and Raman spectroscopy, and used AlphaFold2 for structural prediction. The line containing 1Ax1 showed higher gluten content and improved dough and gluten properties. We also observed changes in the gluten network and secondary structure, including higher beta-sheet and beta-turn content and lower alpha-helix content. The study supported a positive contribution of 1Ax1 to processing quality. For me, the key lesson was to connect molecular and structural observations with functional measurements, while keeping the limits of each method in mind.",
+      "file": "audio/q2__a1__en__us.mp3",
+      "duration": 51.432
+    },
+    {
+      "id": "q2::a1::en::uk",
+      "part": "q2::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Our question was how the 1Ax1 high-molecular-weight glutenin subunit influences gluten properties and breadmaking quality. We compared a pair of wheat lines with allelic variation at the Glu-A1 locus. I carried out the experimental work. We combined functional measurements with confocal microscopy, FTIR and Raman spectroscopy, and used AlphaFold2 for structural prediction. The line containing 1Ax1 showed higher gluten content and improved dough and gluten properties. We also observed changes in the gluten network and secondary structure, including higher beta-sheet and beta-turn content and lower alpha-helix content. The study supported a positive contribution of 1Ax1 to processing quality. For me, the key lesson was to connect molecular and structural observations with functional measurements, while keeping the limits of each method in mind.",
+      "file": "audio/q2__a1__en__uk.mp3",
+      "duration": 53.808
+    },
+    {
+      "id": "q2::a1::zh",
+      "part": "q2::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我们的研究问题是1Ax1高分子量谷蛋白亚基如何影响面筋性质和面包制作品质。我们比较了一对在Glu-A1位点存在等位变异的小麦品系。我完成了实验工作。我们将功能测量与共聚焦显微镜、傅里叶变换红外光谱和拉曼光谱结合，并使用AlphaFold2进行结构预测。含有1Ax1的品系表现出更高的面筋含量，以及更好的面团和面筋性质。我们还观察到面筋网络和二级结构的变化，包括β-折叠和β-转角含量升高、α-螺旋含量降低。这项研究支持1Ax1对加工品质具有积极贡献。对我而言，最重要的收获是把分子与结构观察同功能测量联系起来，同时认识到各方法的局限。",
+      "file": "audio/q2__a1__zh.mp3",
+      "duration": 52.008
+    },
+    {
+      "id": "q3::q::en::us",
+      "part": "q3::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What exactly was your contribution to this paper?",
+      "file": "audio/q3__q__en__us.mp3",
+      "duration": 2.832
+    },
+    {
+      "id": "q3::q::en::uk",
+      "part": "q3::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What exactly was your contribution to this paper?",
+      "file": "audio/q3__q__en__uk.mp3",
+      "duration": 3.504
+    },
+    {
+      "id": "q3::q::zh",
+      "part": "q3::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你在这篇论文中的具体贡献是什么？",
+      "file": "audio/q3__q__zh.mp3",
+      "duration": 3.336
+    },
+    {
+      "id": "q3::a1::en::us",
+      "part": "q3::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I was a co-first author, listed first on the paper, and I carried out all of the experimental work for this study. This included the gluten property measurements, structural characterization, and functional quality evaluation. I also contributed to data analysis and manuscript preparation. The paper was a team effort.",
+      "file": "audio/q3__a1__en__us.mp3",
+      "duration": 18.984
+    },
+    {
+      "id": "q3::a1::en::uk",
+      "part": "q3::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I was a co-first author, listed first on the paper, and I carried out all of the experimental work for this study. This included the gluten property measurements, structural characterization, and functional quality evaluation. I also contributed to data analysis and manuscript preparation. The paper was a team effort.",
+      "file": "audio/q3__a1__en__uk.mp3",
+      "duration": 20.928
+    },
+    {
+      "id": "q3::a1::zh",
+      "part": "q3::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我是共同第一作者，在论文作者名单中列首，并完成了这项研究的全部实验工作，包括面筋性质测定、结构表征和功能品质评价。我也参与了数据分析和论文撰写。这篇论文是团队合作的成果。",
+      "file": "audio/q3__a1__zh.mp3",
+      "duration": 18.048
+    },
+    {
+      "id": "q4::q::en::us",
+      "part": "q4::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Why do you want to pursue a PhD, and why are you interested in my group?",
+      "file": "audio/q4__q__en__us.mp3",
+      "duration": 3.936
+    },
+    {
+      "id": "q4::q::en::uk",
+      "part": "q4::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Why do you want to pursue a PhD, and why are you interested in my group?",
+      "file": "audio/q4__q__en__uk.mp3",
+      "duration": 5.232
+    },
+    {
+      "id": "q4::q::zh",
+      "part": "q4::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你为什么想攻读博士，又为什么对我的课题组感兴趣？",
+      "file": "audio/q4__q__zh.mp3",
+      "duration": 4.8
+    },
+    {
+      "id": "q4::a1::en::us",
+      "part": "q4::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Gaining some exposure to neuroscience helped me clarify my research interests. I realized that I am most interested in cereal science, especially how grain composition affects food quality and health-related properties. My previous work on 1Ax1 gave me a foundation in linking wheat proteins with gluten functionality and breadmaking quality. I would like to build on that experience through a PhD. Your work on wheat quality and cereal chemistry connects closely with my background. I am particularly interested in studying how protein composition relates to processing performance, while developing stronger skills in research design and quality evaluation.",
+      "file": "audio/q4__a1__en__us.mp3",
+      "duration": 37.44
+    },
+    {
+      "id": "q4::a1::en::uk",
+      "part": "q4::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Gaining some exposure to neuroscience helped me clarify my research interests. I realized that I am most interested in cereal science, especially how grain composition affects food quality and health-related properties. My previous work on 1Ax1 gave me a foundation in linking wheat proteins with gluten functionality and breadmaking quality. I would like to build on that experience through a PhD. Your work on wheat quality and cereal chemistry connects closely with my background. I am particularly interested in studying how protein composition relates to processing performance, while developing stronger skills in research design and quality evaluation.",
+      "file": "audio/q4__a1__en__uk.mp3",
+      "duration": 40.656
+    },
+    {
+      "id": "q4::a1::zh",
+      "part": "q4::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "接触脑科学帮助我明确了自己的研究兴趣。我发现自己最感兴趣的是谷物科学，尤其是谷物组成如何影响食品品质及健康相关性质。以前的1Ax1研究让我具备了将小麦蛋白与面筋功能和面包品质联系起来的基础。我希望通过博士研究继续深入。您在小麦品质和谷物化学方面的工作与我的背景密切相关。我尤其想研究蛋白组成与加工表现的关系，同时加强研究设计和品质评价能力。",
+      "file": "audio/q4__a1__zh.mp3",
+      "duration": 35.208
+    },
+    {
+      "id": "q5::q::en::us",
+      "part": "q5::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What have you been doing since 2023, and why do you want to return to research?",
+      "file": "audio/q5__q__en__us.mp3",
+      "duration": 4.68
+    },
+    {
+      "id": "q5::q::en::uk",
+      "part": "q5::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What have you been doing since 2023, and why do you want to return to research?",
+      "file": "audio/q5__q__en__uk.mp3",
+      "duration": 5.592
+    },
+    {
+      "id": "q5::q::zh",
+      "part": "q5::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "自2023年以来你做了什么？为什么想重返科研？",
+      "file": "audio/q5__q__zh.mp3",
+      "duration": 5.448
+    },
+    {
+      "id": "q5::a1::en::us",
+      "part": "q5::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Since 2023, I have been teaching biology and physics to middle-school students on a part-time basis. This work has given me practice in explaining scientific ideas clearly. My exposure to neuroscience helped me realize that I am most interested in cereal science, food quality, and health-related properties. I would now like to return to full-time research and build on my previous work on wheat proteins. I understand that I will need to refresh experimental routines and learn the methods used in your group. I would be ready to do that systematically as I start the PhD.",
+      "file": "audio/q5__a1__en__us.mp3",
+      "duration": 32.256
+    },
+    {
+      "id": "q5::a1::en::uk",
+      "part": "q5::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Since 2023, I have been teaching biology and physics to middle-school students on a part-time basis. This work has given me practice in explaining scientific ideas clearly. My exposure to neuroscience helped me realize that I am most interested in cereal science, food quality, and health-related properties. I would now like to return to full-time research and build on my previous work on wheat proteins. I understand that I will need to refresh experimental routines and learn the methods used in your group. I would be ready to do that systematically as I start the PhD.",
+      "file": "audio/q5__a1__en__uk.mp3",
+      "duration": 36.336
+    },
+    {
+      "id": "q5::a1::zh",
+      "part": "q5::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "自2023年以来，我一直兼职给初中学生教生物和物理。这份工作让我练习了如何清楚地解释科学概念。接触脑科学帮助我意识到，自己最感兴趣的是谷物科学、食品品质和健康相关性质。我现在希望重返全职科研，在以前的小麦蛋白研究基础上继续深入。我明白自己需要重新熟悉实验流程，并学习您课题组使用的方法。我愿意在博士开始阶段系统地完成这些训练。",
+      "file": "audio/q5__a1__zh.mp3",
+      "duration": 33.888
+    },
+    {
+      "id": "q6::q::en::us",
+      "part": "q6::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What would you like to investigate during your PhD?",
+      "file": "audio/q6__q__en__us.mp3",
+      "duration": 2.88
+    },
+    {
+      "id": "q6::q::en::uk",
+      "part": "q6::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What would you like to investigate during your PhD?",
+      "file": "audio/q6__q__en__uk.mp3",
+      "duration": 3.648
+    },
+    {
+      "id": "q6::q::zh",
+      "part": "q6::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你希望在博士期间研究什么？",
+      "file": "audio/q6__q__zh.mp3",
+      "duration": 2.952
+    },
+    {
+      "id": "q6::a1::en::us",
+      "part": "q6::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "One direction I would like to discuss is how HMW glutenin composition relates to gluten polymer formation and end-use quality in hard red spring wheat. I would start with available lines with contrasting protein profiles, preferably with comparable genetic backgrounds. I would combine protein characterization with dough and baking measurements, while accounting for total protein, starch damage, and arabinoxylan. If we found a consistent difference, we could test whether it remains stable under different growing conditions, such as nitrogen treatments. My 1Ax1 experience would give me a starting point. This is a preliminary idea, and I would adapt it to your group's priorities and available materials.",
+      "file": "audio/q6__a1__en__us.mp3",
+      "duration": 40.368
+    },
+    {
+      "id": "q6::a1::en::uk",
+      "part": "q6::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "One direction I would like to discuss is how HMW glutenin composition relates to gluten polymer formation and end-use quality in hard red spring wheat. I would start with available lines with contrasting protein profiles, preferably with comparable genetic backgrounds. I would combine protein characterization with dough and baking measurements, while accounting for total protein, starch damage, and arabinoxylan. If we found a consistent difference, we could test whether it remains stable under different growing conditions, such as nitrogen treatments. My 1Ax1 experience would give me a starting point. This is a preliminary idea, and I would adapt it to your group's priorities and available materials.",
+      "file": "audio/q6__a1__en__uk.mp3",
+      "duration": 43.656
+    },
+    {
+      "id": "q6::a1::zh",
+      "part": "q6::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我想讨论的一个方向是，硬红春小麦中的高分子量谷蛋白组成如何与面筋聚合物形成及终端产品品质相关。我会从现有的、蛋白特征不同的品系入手，最好选择遗传背景相近的材料。我会把蛋白表征与面团和烘焙测量结合，同时考虑总蛋白、淀粉损伤和阿拉伯木聚糖的影响。如果发现稳定的差异，我们可以进一步检验这些差异是否在不同生长条件下保持稳定，例如不同氮肥处理。我的1Ax1研究经历可以作为起点。这只是初步想法，我会根据您课题组的重点和现有材料进行调整。",
+      "file": "audio/q6__a1__zh.mp3",
+      "duration": 43.128
+    },
+    {
+      "id": "q7::q::en::us",
+      "part": "q7::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Which techniques are you most comfortable with? What would you need to learn?",
+      "file": "audio/q7__q__en__us.mp3",
+      "duration": 3.792
+    },
+    {
+      "id": "q7::q::en::uk",
+      "part": "q7::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Which techniques are you most comfortable with? What would you need to learn?",
+      "file": "audio/q7__q__en__uk.mp3",
+      "duration": 5.136
+    },
+    {
+      "id": "q7::q::zh",
+      "part": "q7::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你最熟悉哪些技术？还需要学习什么？",
+      "file": "audio/q7__q__zh.mp3",
+      "duration": 4.224
+    },
+    {
+      "id": "q7::a1::en::us",
+      "part": "q7::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I have hands-on experience with protein characterization, including HPLC, SDS-PAGE, and physicochemical measurements. I have also used FTIR and Raman spectroscopy to study structural features, and I have experience with proteomics data analysis. My strongest contribution would be connecting experimental measurements with their interpretation in wheat quality research. I would need to learn the specific quality-testing procedures used in your group and strengthen my understanding of hard red spring wheat. I would be comfortable starting with supervised training and building independence as I become familiar with the project.",
+      "file": "audio/q7__a1__en__us.mp3",
+      "duration": 35.544
+    },
+    {
+      "id": "q7::a1::en::uk",
+      "part": "q7::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I have hands-on experience with protein characterization, including HPLC, SDS-PAGE, and physicochemical measurements. I have also used FTIR and Raman spectroscopy to study structural features, and I have experience with proteomics data analysis. My strongest contribution would be connecting experimental measurements with their interpretation in wheat quality research. I would need to learn the specific quality-testing procedures used in your group and strengthen my understanding of hard red spring wheat. I would be comfortable starting with supervised training and building independence as I become familiar with the project.",
+      "file": "audio/q7__a1__en__uk.mp3",
+      "duration": 38.616
+    },
+    {
+      "id": "q7::a1::zh",
+      "part": "q7::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我有蛋白表征方面的实际操作经验，包括高效液相色谱、十二烷基硫酸钠聚丙烯酰胺凝胶电泳和理化测定。我也使用过傅里叶变换红外光谱和拉曼光谱研究结构特征，并有蛋白组数据分析经验。我最能发挥作用的地方是，把实验测量与小麦品质研究中的结果解释联系起来。我需要学习您课题组具体的品质检测流程，并加深对硬红春小麦的理解。我愿意先接受指导下的训练，随着对项目逐渐熟悉，再建立独立工作能力。",
+      "file": "audio/q7__a1__zh.mp3",
+      "duration": 35.592
+    },
+    {
+      "id": "q8::q::en::us",
+      "part": "q8::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What are the main limitations of your study? How would you improve it?",
+      "file": "audio/q8__q__en__us.mp3",
+      "duration": 3.696
+    },
+    {
+      "id": "q8::q::en::uk",
+      "part": "q8::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What are the main limitations of your study? How would you improve it?",
+      "file": "audio/q8__q__en__uk.mp3",
+      "duration": 5.088
+    },
+    {
+      "id": "q8::q::zh",
+      "part": "q8::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你的研究有哪些主要局限？你会如何改进？",
+      "file": "audio/q8__q__zh.mp3",
+      "duration": 4.992
+    },
+    {
+      "id": "q8::a1::en::us",
+      "part": "q8::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "The study gives useful evidence from the materials we compared, but I would be careful about generalizing the result to all wheat backgrounds and growing conditions. I would also distinguish observed changes in gluten structure from a fully established molecular mechanism. AlphaFold2 provided a predicted model, and the spectroscopy described features of the gluten samples. To strengthen the evidence, I would examine additional genetic backgrounds and environments, account for differences in protein amount and composition, and use targeted experiments to test a specific mechanism suggested by the results.",
+      "file": "audio/q8__a1__en__us.mp3",
+      "duration": 33.576
+    },
+    {
+      "id": "q8::a1::en::uk",
+      "part": "q8::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "The study gives useful evidence from the materials we compared, but I would be careful about generalizing the result to all wheat backgrounds and growing conditions. I would also distinguish observed changes in gluten structure from a fully established molecular mechanism. AlphaFold2 provided a predicted model, and the spectroscopy described features of the gluten samples. To strengthen the evidence, I would examine additional genetic backgrounds and environments, account for differences in protein amount and composition, and use targeted experiments to test a specific mechanism suggested by the results.",
+      "file": "audio/q8__a1__en__uk.mp3",
+      "duration": 34.776
+    },
+    {
+      "id": "q8::a1::zh",
+      "part": "q8::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "这项研究为我们比较的材料提供了有价值的证据，但我会谨慎地将结果推广到所有小麦遗传背景和生长条件。我也会区分已观察到的面筋结构变化与已经完整证明的分子机制。AlphaFold2提供的是预测模型，而光谱描述的是面筋样品的结构特征。为了加强证据，我会研究更多遗传背景和环境，考虑蛋白数量与组成的差异，并通过有针对性的实验检验结果所提示的某个具体机制。",
+      "file": "audio/q8__a1__zh.mp3",
+      "duration": 32.448
+    },
+    {
+      "id": "q9::q::en::us",
+      "part": "q9::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "How could your proteomics or starch experience contribute to our research?",
+      "file": "audio/q9__q__en__us.mp3",
+      "duration": 4.248
+    },
+    {
+      "id": "q9::q::en::uk",
+      "part": "q9::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "How could your proteomics or starch experience contribute to our research?",
+      "file": "audio/q9__q__en__uk.mp3",
+      "duration": 4.992
+    },
+    {
+      "id": "q9::q::zh",
+      "part": "q9::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你的蛋白组或淀粉研究经历可以如何帮助我们的研究？",
+      "file": "audio/q9__q__zh.mp3",
+      "duration": 4.92
+    },
+    {
+      "id": "q9::a1::en::us",
+      "part": "q9::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "My proteomics work gave me experience in interpreting changes across groups of proteins, rather than focusing on only one protein. For example, our wheat ER study examined protein changes under salt stress. My starch-related work helped me think about relationships between composition, structure, and functional properties. Those projects addressed different research questions and endpoints, so I would need to learn the details of grain-quality workflows. However, the experience could help me connect protein changes with starch-related factors when studying flour and dough performance.",
+      "file": "audio/q9__a1__en__us.mp3",
+      "duration": 33.792
+    },
+    {
+      "id": "q9::a1::en::uk",
+      "part": "q9::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "My proteomics work gave me experience in interpreting changes across groups of proteins, rather than focusing on only one protein. For example, our wheat ER study examined protein changes under salt stress. My starch-related work helped me think about relationships between composition, structure, and functional properties. Those projects addressed different research questions and endpoints, so I would need to learn the details of grain-quality workflows. However, the experience could help me connect protein changes with starch-related factors when studying flour and dough performance.",
+      "file": "audio/q9__a1__en__uk.mp3",
+      "duration": 36.312
+    },
+    {
+      "id": "q9::a1::zh",
+      "part": "q9::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "蛋白组研究让我积累了分析多类蛋白变化的经验，而不只是关注单个蛋白。例如，我们的小麦内质网研究考察了盐胁迫下的蛋白变化。淀粉相关工作帮助我思考组成、结构与功能性质之间的关系。这些项目的研究问题和终点指标各不相同，因此我还需要学习谷物品质研究的具体流程。不过，这些经历可以帮助我在研究面粉和面团表现时，将蛋白变化与淀粉相关因素联系起来。",
+      "file": "audio/q9__a1__zh.mp3",
+      "duration": 34.464
+    },
+    {
+      "id": "q10::q::en::us",
+      "part": "q10::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Tell me about an experiment that did not work and how you handled it.",
+      "file": "audio/q10__q__en__us.mp3",
+      "duration": 3.696
+    },
+    {
+      "id": "q10::q::en::uk",
+      "part": "q10::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Tell me about an experiment that did not work and how you handled it.",
+      "file": "audio/q10__q__en__uk.mp3",
+      "duration": 4.248
+    },
+    {
+      "id": "q10::q::zh",
+      "part": "q10::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "请举一个实验未成功的例子，并说明你如何处理。",
+      "file": "audio/q10__q__zh.mp3",
+      "duration": 5.184
+    },
+    {
+      "id": "q10::a1::en::us",
+      "part": "q10::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "During [an experiment you actually performed], I encountered [the specific problem]. I first checked [the control or likely source of variation]. I then changed [one actual condition] and compared the result with [the relevant control]. The outcome was [what really happened]. It taught me to [a concrete lesson about controls, reproducibility, or troubleshooting].",
+      "file": "audio/q10__a1__en__us.mp3",
+      "duration": 21.456
+    },
+    {
+      "id": "q10::a1::en::uk",
+      "part": "q10::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "During [an experiment you actually performed], I encountered [the specific problem]. I first checked [the control or likely source of variation]. I then changed [one actual condition] and compared the result with [the relevant control]. The outcome was [what really happened]. It taught me to [a concrete lesson about controls, reproducibility, or troubleshooting].",
+      "file": "audio/q10__a1__en__uk.mp3",
+      "duration": 24.768
+    },
+    {
+      "id": "q10::a1::zh",
+      "part": "q10::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "在进行[你实际做过的实验]时，我遇到了[具体问题]。我首先检查了[对照或可能的变异来源]。随后，我改变了[一个实际条件]，并将结果与[相关对照]进行比较。最后的结果是[真实发生的情况]。这让我学到了[关于对照、可重复性或排错的一条具体经验]。",
+      "file": "audio/q10__a1__zh.mp3",
+      "duration": 26.16
+    },
+    {
+      "id": "q11::q::en::us",
+      "part": "q11::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "When would you be able to start? What is your application status?",
+      "file": "audio/q11__q__en__us.mp3",
+      "duration": 3.576
+    },
+    {
+      "id": "q11::q::en::uk",
+      "part": "q11::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "When would you be able to start? What is your application status?",
+      "file": "audio/q11__q__en__uk.mp3",
+      "duration": 5.136
+    },
+    {
+      "id": "q11::q::zh",
+      "part": "q11::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你什么时候可以开始？目前申请进展如何？",
+      "file": "audio/q11__q__zh.mp3",
+      "duration": 4.536
+    },
+    {
+      "id": "q11::a1::en::us",
+      "part": "q11::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I am hoping to begin my PhD in 2027. I would be happy to discuss which intake works best for your group and the graduate program. My current application and English-test status is [your actual status]. Could you advise me on the appropriate program and the next steps if you think my background could be a good fit?",
+      "file": "audio/q11__a1__en__us.mp3",
+      "duration": 17.904
+    },
+    {
+      "id": "q11::a1::en::uk",
+      "part": "q11::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I am hoping to begin my PhD in 2027. I would be happy to discuss which intake works best for your group and the graduate program. My current application and English-test status is [your actual status]. Could you advise me on the appropriate program and the next steps if you think my background could be a good fit?",
+      "file": "audio/q11__a1__en__uk.mp3",
+      "duration": 20.376
+    },
+    {
+      "id": "q11::a1::zh",
+      "part": "q11::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我希望于2027年开始博士学习。我愿意讨论哪个入学批次最适合您的课题组和研究生项目。目前，我的申请和英语考试状态是[你的实际状态]。如果您认为我的背景比较契合，您能建议一下适合申请的项目和下一步流程吗？",
+      "file": "audio/q11__a1__zh.mp3",
+      "duration": 21.0
+    },
+    {
+      "id": "q12::q::en::us",
+      "part": "q12::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "How do you work with others and respond to feedback?",
+      "file": "audio/q12__q__en__us.mp3",
+      "duration": 2.952
+    },
+    {
+      "id": "q12::q::en::uk",
+      "part": "q12::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "How do you work with others and respond to feedback?",
+      "file": "audio/q12__q__en__uk.mp3",
+      "duration": 3.432
+    },
+    {
+      "id": "q12::q::zh",
+      "part": "q12::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你如何与他人合作并回应反馈？",
+      "file": "audio/q12__q__zh.mp3",
+      "duration": 3.552
+    },
+    {
+      "id": "q12::a1::en::us",
+      "part": "q12::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I try to make my responsibilities clear and discuss problems early. When I receive feedback, I first check whether I understand the concern, then look at the data or procedure that could address it. One example was [a real discussion with a supervisor or collaborator]. I responded by [what you actually did], and the result was [the actual outcome]. I would want regular communication with my supervisor, especially while learning a new project, and gradually take more responsibility as my understanding develops.",
+      "file": "audio/q12__a1__en__us.mp3",
+      "duration": 28.776
+    },
+    {
+      "id": "q12::a1::en::uk",
+      "part": "q12::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I try to make my responsibilities clear and discuss problems early. When I receive feedback, I first check whether I understand the concern, then look at the data or procedure that could address it. One example was [a real discussion with a supervisor or collaborator]. I responded by [what you actually did], and the result was [the actual outcome]. I would want regular communication with my supervisor, especially while learning a new project, and gradually take more responsibility as my understanding develops.",
+      "file": "audio/q12__a1__en__uk.mp3",
+      "duration": 31.992
+    },
+    {
+      "id": "q12::a1::zh",
+      "part": "q12::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我会尽量明确自己的职责，并尽早沟通问题。收到反馈时，我首先确认是否理解了对方的关注点，再查看哪些数据或操作步骤可以回应这个问题。例如，[一次真实的导师或合作者讨论]。我通过[你实际采取的行动]作出回应，结果是[真实结果]。我希望与导师保持定期沟通，尤其是在学习新项目时；随着理解加深，我会逐渐承担更多责任。",
+      "file": "audio/q12__a1__zh.mp3",
+      "duration": 31.32
+    },
+    {
+      "id": "t1::q::en::us",
+      "part": "t1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Did AlphaFold2 prove the structure or explain the mechanism?",
+      "file": "audio/t1__q__en__us.mp3",
+      "duration": 3.72
+    },
+    {
+      "id": "t1::q::en::uk",
+      "part": "t1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Did AlphaFold2 prove the structure or explain the mechanism?",
+      "file": "audio/t1__q__en__uk.mp3",
+      "duration": 4.176
+    },
+    {
+      "id": "t1::q::zh",
+      "part": "t1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "AlphaFold2是否证明了结构，或解释了机制？",
+      "file": "audio/t1__q__zh.mp3",
+      "duration": 4.488
+    },
+    {
+      "id": "t1::a1::en::us",
+      "part": "t1::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "No. It provided a predicted model that helped us compare possible structural features. I would separate that prediction from experimental evidence. A model of an individual subunit also does not establish the structure of the whole gluten polymer in dough. I would examine confidence information and use experiments to test any specific structural explanation.",
+      "file": "audio/t1__a1__en__us.mp3",
+      "duration": 21.0
+    },
+    {
+      "id": "t1::a1::en::uk",
+      "part": "t1::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "No. It provided a predicted model that helped us compare possible structural features. I would separate that prediction from experimental evidence. A model of an individual subunit also does not establish the structure of the whole gluten polymer in dough. I would examine confidence information and use experiments to test any specific structural explanation.",
+      "file": "audio/t1__a1__en__uk.mp3",
+      "duration": 22.872
+    },
+    {
+      "id": "t1::a1::zh",
+      "part": "t1::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "没有。它提供了预测模型，帮助我们比较可能的结构特征。我会把这种预测与实验证据区分开来。单个亚基的模型也不能证明面团中完整面筋聚合物的结构。我会检查预测的置信度信息，并用实验检验具体的结构解释。",
+      "file": "audio/t1__a1__zh.mp3",
+      "duration": 19.656
+    },
+    {
+      "id": "t2::q::en::us",
+      "part": "t2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "How did the different methods support your conclusion?",
+      "file": "audio/t2__q__en__us.mp3",
+      "duration": 2.592
+    },
+    {
+      "id": "t2::q::en::uk",
+      "part": "t2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "How did the different methods support your conclusion?",
+      "file": "audio/t2__q__en__uk.mp3",
+      "duration": 3.48
+    },
+    {
+      "id": "t2::q::zh",
+      "part": "t2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "不同方法是如何支持你的结论的？",
+      "file": "audio/t2__q__zh.mp3",
+      "duration": 3.696
+    },
+    {
+      "id": "t2::a1::en::us",
+      "part": "t2::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "The methods addressed different levels. Confocal microscopy described the gluten network, while FTIR and Raman spectroscopy provided information about secondary-structure features. Functional measurements examined how the material behaved. When these results showed a consistent pattern, they supported a structure-function relationship. They did not by themselves establish every molecular step responsible for that pattern.",
+      "file": "audio/t2__a1__en__us.mp3",
+      "duration": 24.168
+    },
+    {
+      "id": "t2::a1::en::uk",
+      "part": "t2::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "The methods addressed different levels. Confocal microscopy described the gluten network, while FTIR and Raman spectroscopy provided information about secondary-structure features. Functional measurements examined how the material behaved. When these results showed a consistent pattern, they supported a structure-function relationship. They did not by themselves establish every molecular step responsible for that pattern.",
+      "file": "audio/t2__a1__en__uk.mp3",
+      "duration": 26.616
+    },
+    {
+      "id": "t2::a1::zh",
+      "part": "t2::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "这些方法考察了不同层次。共聚焦显微镜描述面筋网络，傅里叶变换红外光谱和拉曼光谱提供二级结构特征的信息，功能测量则考察材料的实际表现。当这些结果显示一致的变化模式时，它们支持结构与功能之间存在关系。但仅靠这些结果，并不能证明造成该变化模式的每一个分子步骤。",
+      "file": "audio/t2__a1__zh.mp3",
+      "duration": 26.592
+    },
+    {
+      "id": "t3::q::en::us",
+      "part": "t3::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "How would you separate an effect of 1Ax1 from an effect of protein quantity?",
+      "file": "audio/t3__q__en__us.mp3",
+      "duration": 4.152
+    },
+    {
+      "id": "t3::q::en::uk",
+      "part": "t3::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "How would you separate an effect of 1Ax1 from an effect of protein quantity?",
+      "file": "audio/t3__q__en__uk.mp3",
+      "duration": 5.088
+    },
+    {
+      "id": "t3::q::zh",
+      "part": "t3::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你会如何区分1Ax1的影响与蛋白数量的影响？",
+      "file": "audio/t3__q__zh.mp3",
+      "duration": 4.632
+    },
+    {
+      "id": "t3::a1::en::us",
+      "part": "t3::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "That is an important distinction because the 1Ax1-containing line also showed higher gluten content. I would consider both protein quantity and composition. In follow-up work, I would use comparable genetic materials, standardize sample preparation, and, where appropriate, compare materials at matched protein levels. I would then examine whether functional differences remain after accounting for protein amount.",
+      "file": "audio/t3__a1__en__us.mp3",
+      "duration": 24.0
+    },
+    {
+      "id": "t3::a1::en::uk",
+      "part": "t3::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "That is an important distinction because the 1Ax1-containing line also showed higher gluten content. I would consider both protein quantity and composition. In follow-up work, I would use comparable genetic materials, standardize sample preparation, and, where appropriate, compare materials at matched protein levels. I would then examine whether functional differences remain after accounting for protein amount.",
+      "file": "audio/t3__a1__en__uk.mp3",
+      "duration": 26.208
+    },
+    {
+      "id": "t3::a1::zh",
+      "part": "t3::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "这种区分很重要，因为含有1Ax1的品系也表现出更高的面筋含量。我会同时考虑蛋白数量与组成。在后续研究中，我会使用可比的遗传材料，统一样品制备流程，并在适当情况下比较蛋白含量匹配的材料。然后检验在考虑蛋白数量后，功能差异是否仍然存在。",
+      "file": "audio/t3__a1__zh.mp3",
+      "duration": 23.88
+    },
+    {
+      "id": "t4::q::en::us",
+      "part": "t4::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Do the correlations and PCA demonstrate causation?",
+      "file": "audio/t4__q__en__us.mp3",
+      "duration": 3.312
+    },
+    {
+      "id": "t4::q::en::uk",
+      "part": "t4::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Do the correlations and PCA demonstrate causation?",
+      "file": "audio/t4__q__en__uk.mp3",
+      "duration": 3.768
+    },
+    {
+      "id": "t4::q::zh",
+      "part": "t4::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "相关性分析和主成分分析是否能证明因果关系？",
+      "file": "audio/t4__q__zh.mp3",
+      "duration": 5.28
+    },
+    {
+      "id": "t4::a1::en::us",
+      "part": "t4::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "No. They help identify relationships and summarize variation among the measured traits. A correlation between secondary-structure features and breadmaking performance is useful, but it does not prove that one feature is the cause. I would use those relationships to generate a focused hypothesis, then test it with a controlled comparison or another targeted experiment.",
+      "file": "audio/t4__a1__en__us.mp3",
+      "duration": 21.288
+    },
+    {
+      "id": "t4::a1::en::uk",
+      "part": "t4::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "No. They help identify relationships and summarize variation among the measured traits. A correlation between secondary-structure features and breadmaking performance is useful, but it does not prove that one feature is the cause. I would use those relationships to generate a focused hypothesis, then test it with a controlled comparison or another targeted experiment.",
+      "file": "audio/t4__a1__en__uk.mp3",
+      "duration": 22.632
+    },
+    {
+      "id": "t4::a1::zh",
+      "part": "t4::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "不能。这些分析有助于识别关系，并概括所测性状之间的变异。二级结构特征与面包制作表现之间的相关性很有价值，但并不能证明某个特征就是原因。我会用这些关系形成一个聚焦的假设，再通过受控比较或其他有针对性的实验进行检验。",
+      "file": "audio/t4__a1__zh.mp3",
+      "duration": 22.152
+    },
+    {
+      "id": "t5::q::en::us",
+      "part": "t5::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Would introducing 1Ax1 always improve breadmaking quality?",
+      "file": "audio/t5__q__en__us.mp3",
+      "duration": 3.624
+    },
+    {
+      "id": "t5::q::en::uk",
+      "part": "t5::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Would introducing 1Ax1 always improve breadmaking quality?",
+      "file": "audio/t5__q__en__uk.mp3",
+      "duration": 4.488
+    },
+    {
+      "id": "t5::q::zh",
+      "part": "t5::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "引入1Ax1是否总能改善面包制作品质？",
+      "file": "audio/t5__q__zh.mp3",
+      "duration": 4.584
+    },
+    {
+      "id": "t5::a1::en::us",
+      "part": "t5::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I would not assume that it would improve every wheat background. The functional effect can depend on other glutenin and gliadin components, protein amount, and growing conditions. Our study supported a positive effect in the materials examined. For breeding applications, I would want evidence across relevant backgrounds and environments, together with agronomic and end-product performance.",
+      "file": "audio/t5__a1__en__us.mp3",
+      "duration": 21.768
+    },
+    {
+      "id": "t5::a1::en::uk",
+      "part": "t5::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I would not assume that it would improve every wheat background. The functional effect can depend on other glutenin and gliadin components, protein amount, and growing conditions. Our study supported a positive effect in the materials examined. For breeding applications, I would want evidence across relevant backgrounds and environments, together with agronomic and end-product performance.",
+      "file": "audio/t5__a1__en__uk.mp3",
+      "duration": 23.304
+    },
+    {
+      "id": "t5::a1::zh",
+      "part": "t5::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我不会假定它能改善所有小麦遗传背景的品质。功能效应可能取决于其他谷蛋白和醇溶蛋白组分、蛋白数量以及生长条件。我们的研究支持它在所考察材料中具有积极作用。对于育种应用，我希望看到相关遗传背景和环境下的证据，同时考察农艺性状和终端产品表现。",
+      "file": "audio/t5__a1__zh.mp3",
+      "duration": 24.408
+    },
+    {
+      "id": "t6::q::en::us",
+      "part": "t6::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What were your controls, biological replicates, and statistical methods?",
+      "file": "audio/t6__q__en__us.mp3",
+      "duration": 4.584
+    },
+    {
+      "id": "t6::q::en::uk",
+      "part": "t6::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What were your controls, biological replicates, and statistical methods?",
+      "file": "audio/t6__q__en__uk.mp3",
+      "duration": 5.304
+    },
+    {
+      "id": "t6::q::zh",
+      "part": "t6::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你的对照、生物学重复和统计方法分别是什么？",
+      "file": "audio/t6__q__zh.mp3",
+      "duration": 4.92
+    },
+    {
+      "id": "t6::a1::en::us",
+      "part": "t6::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "We compared [the exact line names and genetic relationship]. The biological replicates were [the actual sampling unit and number], and technical repeats were [the actual number and purpose]. For [the main outcome], we used [the actual statistical method]. I would distinguish variation between biological samples from repeat measurements of the same sample when explaining the strength of the result.",
+      "file": "audio/t6__a1__en__us.mp3",
+      "duration": 23.04
+    },
+    {
+      "id": "t6::a1::en::uk",
+      "part": "t6::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "We compared [the exact line names and genetic relationship]. The biological replicates were [the actual sampling unit and number], and technical repeats were [the actual number and purpose]. For [the main outcome], we used [the actual statistical method]. I would distinguish variation between biological samples from repeat measurements of the same sample when explaining the strength of the result.",
+      "file": "audio/t6__a1__en__uk.mp3",
+      "duration": 25.32
+    },
+    {
+      "id": "t6::a1::zh",
+      "part": "t6::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我们比较了[准确的品系名称及其遗传关系]。生物学重复为[实际取样单位及数量]，技术重复为[实际次数及目的]。对于[主要结果指标]，我们使用了[实际统计方法]。在解释结果证据强度时，我会区分不同生物样品之间的变异与同一样品的重复测量。",
+      "file": "audio/t6__a1__zh.mp3",
+      "duration": 23.328
+    },
+    {
+      "id": "paper-1::q::en::us",
+      "part": "paper-1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Your 1Ay work made me interested in looking beyond a single glutenin subunit and considering the broader grain protein network. How would you prioritize protein candidates for functional validation?",
+      "file": "audio/paper-1__q__en__us.mp3",
+      "duration": 11.208
+    },
+    {
+      "id": "paper-1::q::en::uk",
+      "part": "paper-1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Your 1Ay work made me interested in looking beyond a single glutenin subunit and considering the broader grain protein network. How would you prioritize protein candidates for functional validation?",
+      "file": "audio/paper-1__q__en__uk.mp3",
+      "duration": 11.952
+    },
+    {
+      "id": "paper-1::q::zh",
+      "part": "paper-1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您关于1Ay的研究让我想超越单个谷蛋白亚基，考虑更广泛的籽粒蛋白网络。您会如何确定优先进行功能验证的候选蛋白？",
+      "file": "audio/paper-1__q__zh.mp3",
+      "duration": 10.968
+    },
+    {
+      "id": "paper-2::q::en::us",
+      "part": "paper-2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I was interested in your recent work linking flour composition with dough and baking quality. It made me think about evaluating glutenin composition together with starch and fiber when extending my previous research.",
+      "file": "audio/paper-2__q__en__us.mp3",
+      "duration": 11.712
+    },
+    {
+      "id": "paper-2::q::en::uk",
+      "part": "paper-2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I was interested in your recent work linking flour composition with dough and baking quality. It made me think about evaluating glutenin composition together with starch and fiber when extending my previous research.",
+      "file": "audio/paper-2__q__en__uk.mp3",
+      "duration": 13.08
+    },
+    {
+      "id": "paper-2::q::zh",
+      "part": "paper-2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我对您近期将面粉组成与面团及烘焙品质联系起来的研究很感兴趣。这让我想到，在拓展以往研究时，可以把谷蛋白组成与淀粉、纤维一起评价。",
+      "file": "audio/paper-2__q__zh.mp3",
+      "duration": 13.584
+    },
+    {
+      "id": "paper-read::q::en::us",
+      "part": "paper-read::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I read your paper",
+      "file": "audio/paper-read__q__en__us.mp3",
+      "duration": 1.872
+    },
+    {
+      "id": "paper-read::q::en::uk",
+      "part": "paper-read::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I read your paper",
+      "file": "audio/paper-read__q__en__uk.mp3",
+      "duration": 2.04
+    },
+    {
+      "id": "paper-read::q::zh",
+      "part": "paper-read::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我读过您的论文",
+      "file": "audio/paper-read__q__zh.mp3",
+      "duration": 2.256
+    },
+    {
+      "id": "paper-read::a1::en::us",
+      "part": "paper-read::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I read the abstract of your study",
+      "file": "audio/paper-read__a1__en__us.mp3",
+      "duration": 2.064
+    },
+    {
+      "id": "paper-read::a1::en::uk",
+      "part": "paper-read::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I read the abstract of your study",
+      "file": "audio/paper-read__a1__en__uk.mp3",
+      "duration": 2.688
+    },
+    {
+      "id": "paper-read::a1::zh",
+      "part": "paper-read::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我读过您这项研究的摘要",
+      "file": "audio/paper-read__a1__zh.mp3",
+      "duration": 2.808
+    },
+    {
+      "id": "ask-role::q::en::us",
+      "part": "ask-role::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Which research questions would you like a new PhD student to focus on, and where do you think my glutenin and proteomics background could contribute most?",
+      "file": "audio/ask-role__q__en__us.mp3",
+      "duration": 8.52
+    },
+    {
+      "id": "ask-role::q::en::uk",
+      "part": "ask-role::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Which research questions would you like a new PhD student to focus on, and where do you think my glutenin and proteomics background could contribute most?",
+      "file": "audio/ask-role__q__en__uk.mp3",
+      "duration": 9.048
+    },
+    {
+      "id": "ask-role::q::zh",
+      "part": "ask-role::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您希望新博士生重点研究哪些问题？您认为我的谷蛋白和蛋白组背景可以在哪方面发挥最大的作用？",
+      "file": "audio/ask-role__q__zh.mp3",
+      "duration": 9.552
+    },
+    {
+      "id": "ask-year::q::en::us",
+      "part": "ask-year::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What would you expect a new PhD student to achieve in the first year, and which skills would be most useful for me to strengthen beforehand?",
+      "file": "audio/ask-year__q__en__us.mp3",
+      "duration": 7.512
+    },
+    {
+      "id": "ask-year::q::en::uk",
+      "part": "ask-year::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What would you expect a new PhD student to achieve in the first year, and which skills would be most useful for me to strengthen beforehand?",
+      "file": "audio/ask-year__q__en__uk.mp3",
+      "duration": 8.136
+    },
+    {
+      "id": "ask-year::q::zh",
+      "part": "ask-year::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您希望新博士生在第一年取得哪些进展？哪些技能最值得我提前加强？",
+      "file": "audio/ask-year__q__zh.mp3",
+      "duration": 7.152
+    },
+    {
+      "id": "ask-2027::q::en::us",
+      "part": "ask-2027::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Are you considering PhD students for a 2027 start? If so, could you tell me about possible assistantship support and the application process?",
+      "file": "audio/ask-2027__q__en__us.mp3",
+      "duration": 8.976
+    },
+    {
+      "id": "ask-2027::q::en::uk",
+      "part": "ask-2027::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Are you considering PhD students for a 2027 start? If so, could you tell me about possible assistantship support and the application process?",
+      "file": "audio/ask-2027__q__en__uk.mp3",
+      "duration": 9.792
+    },
+    {
+      "id": "ask-2027::q::zh",
+      "part": "ask-2027::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您是否考虑招收2027年入学的博士生？如果是，您能介绍一下可能的助研或助教岗位资助，以及申请流程吗？",
+      "file": "audio/ask-2027__q__zh.mp3",
+      "duration": 10.92
+    },
+    {
+      "id": "ask-guide::q::en::us",
+      "part": "ask-guide::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "How do you usually guide PhD students as they develop their projects and become more independent?",
+      "file": "audio/ask-guide__q__en__us.mp3",
+      "duration": 5.4
+    },
+    {
+      "id": "ask-guide::q::en::uk",
+      "part": "ask-guide::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "How do you usually guide PhD students as they develop their projects and become more independent?",
+      "file": "audio/ask-guide__q__en__uk.mp3",
+      "duration": 6.024
+    },
+    {
+      "id": "ask-guide::q::zh",
+      "part": "ask-guide::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您通常如何指导博士生逐步发展自己的项目，并提高独立研究能力？",
+      "file": "audio/ask-guide__q__zh.mp3",
+      "duration": 6.528
+    },
+    {
+      "id": "live-open::q::en::us",
+      "part": "live-open::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Good morning, Dr. Islam. Thank you for meeting with me. Can you hear me clearly?",
+      "file": "audio/live-open__q__en__us.mp3",
+      "duration": 4.824
+    },
+    {
+      "id": "live-open::q::en::uk",
+      "part": "live-open::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Good morning, Dr. Islam. Thank you for meeting with me. Can you hear me clearly?",
+      "file": "audio/live-open__q__en__uk.mp3",
+      "duration": 7.032
+    },
+    {
+      "id": "live-open::q::zh",
+      "part": "live-open::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "早上好，Islam博士。感谢您与我见面。您能清楚地听到我的声音吗？",
+      "file": "audio/live-open__q__zh.mp3",
+      "duration": 7.08
+    },
+    {
+      "id": "live-repeat::q::en::us",
+      "part": "live-repeat::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Could you please repeat the last part of the question?",
+      "file": "audio/live-repeat__q__en__us.mp3",
+      "duration": 2.496
+    },
+    {
+      "id": "live-repeat::q::en::uk",
+      "part": "live-repeat::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Could you please repeat the last part of the question?",
+      "file": "audio/live-repeat__q__en__uk.mp3",
+      "duration": 3.264
+    },
+    {
+      "id": "live-repeat::q::zh",
+      "part": "live-repeat::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您可以再重复一下问题的最后一部分吗？",
+      "file": "audio/live-repeat__q__zh.mp3",
+      "duration": 3.528
+    },
+    {
+      "id": "live-think::q::en::us",
+      "part": "live-think::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Let me take a moment to think about that.",
+      "file": "audio/live-think__q__en__us.mp3",
+      "duration": 2.208
+    },
+    {
+      "id": "live-think::q::en::uk",
+      "part": "live-think::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Let me take a moment to think about that.",
+      "file": "audio/live-think__q__en__uk.mp3",
+      "duration": 2.856
+    },
+    {
+      "id": "live-think::q::zh",
+      "part": "live-think::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "请让我稍微想一下。",
+      "file": "audio/live-think__q__zh.mp3",
+      "duration": 2.136
+    },
+    {
+      "id": "live-number::q::en::us",
+      "part": "live-number::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I do not want to give you an inaccurate number. I can check the original record and follow up after the meeting.",
+      "file": "audio/live-number__q__en__us.mp3",
+      "duration": 5.856
+    },
+    {
+      "id": "live-number::q::en::uk",
+      "part": "live-number::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I do not want to give you an inaccurate number. I can check the original record and follow up after the meeting.",
+      "file": "audio/live-number__q__en__uk.mp3",
+      "duration": 6.936
+    },
+    {
+      "id": "live-number::q::zh",
+      "part": "live-number::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我不想给您一个不准确的数字。我可以核对原始记录，并在会后再向您反馈。",
+      "file": "audio/live-number__q__zh.mp3",
+      "duration": 6.864
+    },
+    {
+      "id": "live-method::q::en::us",
+      "part": "live-method::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I have not used that method directly, but I would be very interested in learning it for the project.",
+      "file": "audio/live-method__q__en__us.mp3",
+      "duration": 5.568
+    },
+    {
+      "id": "live-method::q::en::uk",
+      "part": "live-method::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I have not used that method directly, but I would be very interested in learning it for the project.",
+      "file": "audio/live-method__q__en__uk.mp3",
+      "duration": 5.688
+    },
+    {
+      "id": "live-method::q::zh",
+      "part": "live-method::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我还没有直接使用过这个方法，但很希望为这个项目学习它。",
+      "file": "audio/live-method__q__zh.mp3",
+      "duration": 5.136
+    },
+    {
+      "id": "live-close::q::en::us",
+      "part": "live-close::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Thank you for the discussion, Dr. Islam. It helped me understand the direction of your group. I would be very interested in exploring a PhD opportunity for 2027. Please let me know if there are any additional materials I should provide.",
+      "file": "audio/live-close__q__en__us.mp3",
+      "duration": 13.392
+    },
+    {
+      "id": "live-close::q::en::uk",
+      "part": "live-close::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Thank you for the discussion, Dr. Islam. It helped me understand the direction of your group. I would be very interested in exploring a PhD opportunity for 2027. Please let me know if there are any additional materials I should provide.",
+      "file": "audio/live-close__q__en__uk.mp3",
+      "duration": 16.392
+    },
+    {
+      "id": "live-close::q::zh",
+      "part": "live-close::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "感谢您的交流，Islam博士。这帮助我理解了您课题组的研究方向。我很希望进一步探讨2027年的博士机会。如果还需要我提供其他材料，请告诉我。",
+      "file": "audio/live-close__q__zh.mp3",
+      "duration": 13.752
+    },
+    {
+      "id": "crib-theme::q::en::us",
+      "part": "crib-theme::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I want to connect wheat protein composition with gluten functionality and end-use quality.",
+      "file": "audio/crib-theme__q__en__us.mp3",
+      "duration": 4.968
+    },
+    {
+      "id": "crib-theme::q::en::uk",
+      "part": "crib-theme::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I want to connect wheat protein composition with gluten functionality and end-use quality.",
+      "file": "audio/crib-theme__q__en__uk.mp3",
+      "duration": 5.592
+    },
+    {
+      "id": "crib-theme::q::zh",
+      "part": "crib-theme::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我希望把小麦蛋白组成与面筋功能和终端产品品质联系起来。",
+      "file": "audio/crib-theme__q__zh.mp3",
+      "duration": 5.76
+    },
+    {
+      "id": "crib-motive::q::en::us",
+      "part": "crib-motive::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Exposure to neuroscience helped me clarify my interests in cereal science, food quality, and health-related properties.",
+      "file": "audio/crib-motive__q__en__us.mp3",
+      "duration": 7.2
+    },
+    {
+      "id": "crib-motive::q::en::uk",
+      "part": "crib-motive::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Exposure to neuroscience helped me clarify my interests in cereal science, food quality, and health-related properties.",
+      "file": "audio/crib-motive__q__en__uk.mp3",
+      "duration": 7.92
+    },
+    {
+      "id": "crib-motive::q::zh",
+      "part": "crib-motive::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "接触脑科学帮助我明确了自己对谷物科学、食品品质及健康相关性质的兴趣。",
+      "file": "audio/crib-motive__q__zh.mp3",
+      "duration": 7.512
+    },
+    {
+      "id": "crib-wont-1::q::en::us",
+      "part": "crib-wont-1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Could you clarify that?",
+      "file": "audio/crib-wont-1__q__en__us.mp3",
+      "duration": 1.872
+    },
+    {
+      "id": "crib-wont-1::q::en::uk",
+      "part": "crib-wont-1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Could you clarify that?",
+      "file": "audio/crib-wont-1__q__en__uk.mp3",
+      "duration": 2.208
+    },
+    {
+      "id": "crib-wont-1::q::zh",
+      "part": "crib-wont-1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您可以进一步解释一下吗？",
+      "file": "audio/crib-wont-1__q__zh.mp3",
+      "duration": 2.856
+    },
+    {
+      "id": "crib-wont-2::q::en::us",
+      "part": "crib-wont-2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Let me think for a moment.",
+      "file": "audio/crib-wont-2__q__en__us.mp3",
+      "duration": 1.872
+    },
+    {
+      "id": "crib-wont-2::q::en::uk",
+      "part": "crib-wont-2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Let me think for a moment.",
+      "file": "audio/crib-wont-2__q__en__uk.mp3",
+      "duration": 2.304
+    },
+    {
+      "id": "crib-wont-2::q::zh",
+      "part": "crib-wont-2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "请让我想一想。",
+      "file": "audio/crib-wont-2__q__zh.mp3",
+      "duration": 2.088
+    },
+    {
+      "id": "crib-wont-3::q::en::us",
+      "part": "crib-wont-3::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I can check the original record and follow up.",
+      "file": "audio/crib-wont-3__q__en__us.mp3",
+      "duration": 2.712
+    },
+    {
+      "id": "crib-wont-3::q::en::uk",
+      "part": "crib-wont-3::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I can check the original record and follow up.",
+      "file": "audio/crib-wont-3__q__en__uk.mp3",
+      "duration": 3.336
+    },
+    {
+      "id": "crib-wont-3::q::zh",
+      "part": "crib-wont-3::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我可以核对原始记录，之后再反馈。",
+      "file": "audio/crib-wont-3__q__zh.mp3",
+      "duration": 3.72
+    },
+    {
+      "id": "extra-clsm::q::en::us",
+      "part": "extra-clsm::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Why do you propose CLSM if we already used SEM?",
+      "file": "audio/extra-clsm__q__en__us.mp3",
+      "duration": 3.048
+    },
+    {
+      "id": "extra-clsm::q::en::uk",
+      "part": "extra-clsm::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Why do you propose CLSM if we already used SEM?",
+      "file": "audio/extra-clsm__q__en__uk.mp3",
+      "duration": 4.104
+    },
+    {
+      "id": "extra-clsm::q::zh",
+      "part": "extra-clsm::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我们已经使用了扫描电子显微镜，你为什么还提出使用激光共聚焦显微镜？",
+      "file": "audio/extra-clsm__q__zh.mp3",
+      "duration": 6.696
+    },
+    {
+      "id": "extra-clsm::a1::en::us",
+      "part": "extra-clsm::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Your SEM results provide valuable evidence about the final product. I would add quantitative measurements of hydrated gluten networks at defined processing stages, to investigate when the structural differences emerge.",
+      "file": "audio/extra-clsm__a1__en__us.mp3",
+      "duration": 12.48
+    },
+    {
+      "id": "extra-clsm::a1::en::uk",
+      "part": "extra-clsm::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Your SEM results provide valuable evidence about the final product. I would add quantitative measurements of hydrated gluten networks at defined processing stages, to investigate when the structural differences emerge.",
+      "file": "audio/extra-clsm__a1__en__uk.mp3",
+      "duration": 13.152
+    },
+    {
+      "id": "extra-clsm::a1::zh",
+      "part": "extra-clsm::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "您的扫描电子显微镜结果为终产品提供了有价值的证据。我希望在明确的加工阶段，增加对水合面筋网络的定量测量，以研究结构差异从什么时候开始出现。",
+      "file": "audio/extra-clsm__a1__zh.mp3",
+      "duration": 13.488
+    },
+    {
+      "id": "extra-first::q::en::us",
+      "part": "extra-first::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What would you do first?",
+      "file": "audio/extra-first__q__en__us.mp3",
+      "duration": 1.872
+    },
+    {
+      "id": "extra-first::q::en::uk",
+      "part": "extra-first::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What would you do first?",
+      "file": "audio/extra-first__q__en__uk.mp3",
+      "duration": 2.208
+    },
+    {
+      "id": "extra-first::q::zh",
+      "part": "extra-first::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你首先会做什么？",
+      "file": "audio/extra-first__q__zh.mp3",
+      "duration": 2.232
+    },
+    {
+      "id": "extra-first::a1::en::us",
+      "part": "extra-first::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I would start with SRF and RRF from the same cultivar, compare equal and optimized water addition, and track the network during mixing and proofing. I would then connect these measurements to specific loaf volume and crumb firmness.",
+      "file": "audio/extra-first__a1__en__us.mp3",
+      "duration": 13.008
+    },
+    {
+      "id": "extra-first::a1::en::uk",
+      "part": "extra-first::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I would start with SRF and RRF from the same cultivar, compare equal and optimized water addition, and track the network during mixing and proofing. I would then connect these measurements to specific loaf volume and crumb firmness.",
+      "file": "audio/extra-first__a1__en__uk.mp3",
+      "duration": 14.304
+    },
+    {
+      "id": "extra-first::a1::zh",
+      "part": "extra-first::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我会从同一品种的石磨精制面粉和辊磨精制面粉入手，比较相同加水量和优化加水量条件，并追踪混合与醒发过程中的网络变化。然后，我会将这些测量结果与面包比容和面包芯硬度联系起来。",
+      "file": "audio/extra-first__a1__zh.mp3",
+      "duration": 17.976
+    },
+    {
+      "id": "extra-af::q::en::us",
+      "part": "extra-af::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "How would you use AlphaFold2?",
+      "file": "audio/extra-af__q__en__us.mp3",
+      "duration": 1.896
+    },
+    {
+      "id": "extra-af::q::en::uk",
+      "part": "extra-af::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "How would you use AlphaFold2?",
+      "file": "audio/extra-af__q__en__uk.mp3",
+      "duration": 2.832
+    },
+    {
+      "id": "extra-af::q::zh",
+      "part": "extra-af::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你会如何使用AlphaFold2？",
+      "file": "audio/extra-af__q__zh.mp3",
+      "duration": 3.168
+    },
+    {
+      "id": "extra-af::a1::en::us",
+      "part": "extra-af::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I would use verified HMW glutenin sequences to formulate local structural hypotheses, inspect prediction confidence, and prioritize experimental validation. The model would support the hypotheses, while biochemical and dough experiments would test them.",
+      "file": "audio/extra-af__a1__en__us.mp3",
+      "duration": 15.792
+    },
+    {
+      "id": "extra-af::a1::en::uk",
+      "part": "extra-af::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I would use verified HMW glutenin sequences to formulate local structural hypotheses, inspect prediction confidence, and prioritize experimental validation. The model would support the hypotheses, while biochemical and dough experiments would test them.",
+      "file": "audio/extra-af__a1__en__uk.mp3",
+      "duration": 16.272
+    },
+    {
+      "id": "extra-af::a1::zh",
+      "part": "extra-af::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我会使用已核实的高分子量谷蛋白序列，提出局部结构假设，检查预测置信度，并确定优先进行实验验证的内容。模型可以为假设提供支持，而生化实验和面团实验负责检验这些假设。",
+      "file": "audio/extra-af__a1__zh.mp3",
+      "duration": 16.632
+    },
+    {
+      "id": "extra-value::q::en::us",
+      "part": "extra-value::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "What is the practical value?",
+      "file": "audio/extra-value__q__en__us.mp3",
+      "duration": 1.872
+    },
+    {
+      "id": "extra-value::q::en::uk",
+      "part": "extra-value::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "What is the practical value?",
+      "file": "audio/extra-value__q__en__uk.mp3",
+      "duration": 2.496
+    },
+    {
+      "id": "extra-value::q::zh",
+      "part": "extra-value::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "这项研究有什么实际价值？",
+      "file": "audio/extra-value__q__zh.mp3",
+      "duration": 3.12
+    },
+    {
+      "id": "extra-value::a1::en::us",
+      "part": "extra-value::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "The results could help select wheat varieties and adjust hydration or bran handling to support bread quality while retaining fiber.",
+      "file": "audio/extra-value__a1__en__us.mp3",
+      "duration": 7.464
+    },
+    {
+      "id": "extra-value::a1::en::uk",
+      "part": "extra-value::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "The results could help select wheat varieties and adjust hydration or bran handling to support bread quality while retaining fiber.",
+      "file": "audio/extra-value__a1__en__uk.mp3",
+      "duration": 7.752
+    },
+    {
+      "id": "extra-value::a1::zh",
+      "part": "extra-value::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "研究结果可能有助于选择小麦品种，并调整水合条件或麸皮处理方式，从而在保留纤维的同时改善面包品质。",
+      "file": "audio/extra-value__a1__zh.mp3",
+      "duration": 10.032
+    },
+    {
+      "id": "gen-past::q::en::us",
+      "part": "gen-past::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Sure. The main question was how differences in gluten proteins relate to their structure and network organization. I used complementary methods because each method provides information at a different level.",
+      "file": "audio/gen-past__q__en__us.mp3",
+      "duration": 11.472
+    },
+    {
+      "id": "gen-past::q::en::uk",
+      "part": "gen-past::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Sure. The main question was how differences in gluten proteins relate to their structure and network organization. I used complementary methods because each method provides information at a different level.",
+      "file": "audio/gen-past__q__en__uk.mp3",
+      "duration": 13.416
+    },
+    {
+      "id": "gen-past::q::zh",
+      "part": "gen-past::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "好的。主要问题是面筋蛋白的差异如何与其结构和网络组织相关。我使用了互补的方法，因为每种方法都能提供不同层次的信息。",
+      "file": "audio/gen-past__q__zh.mp3",
+      "duration": 12.432
+    },
+    {
+      "id": "gen-future::q::en::us",
+      "part": "gen-future::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Sure. My main question would be whether changes in gluten structure help explain how a treatment affects dough functionality and product quality.",
+      "file": "audio/gen-future__q__en__us.mp3",
+      "duration": 8.28
+    },
+    {
+      "id": "gen-future::q::en::uk",
+      "part": "gen-future::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Sure. My main question would be whether changes in gluten structure help explain how a treatment affects dough functionality and product quality.",
+      "file": "audio/gen-future__q__en__uk.mp3",
+      "duration": 9.168
+    },
+    {
+      "id": "gen-future::q::zh",
+      "part": "gen-future::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "好的。我的主要问题是，面筋结构的变化是否有助于解释某种处理如何影响面团功能和产品品质。",
+      "file": "audio/gen-future__q__zh.mp3",
+      "duration": 10.224
+    },
+    {
+      "id": "a1::q::en::us",
+      "part": "a1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "1. Why did you use PSIPRED?",
+      "file": "audio/a1__q__en__us.mp3",
+      "duration": 2.184
+    },
+    {
+      "id": "a1::q::en::uk",
+      "part": "a1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "1. Why did you use PSIPRED?",
+      "file": "audio/a1__q__en__uk.mp3",
+      "duration": 2.88
+    },
+    {
+      "id": "a1::q::zh",
+      "part": "a1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你为什么使用PSIPRED二级结构预测工具？",
+      "file": "audio/a1__q__zh.mp3",
+      "duration": 4.08
+    },
+    {
+      "id": "a1::a1::en::us",
+      "part": "a1::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I used PSIPRED to compare the predicted secondary structures of 40 HMW glutenin sequences from wheat and related species, including both x- and y-type subunits. It predicts helix, strand and coil states along a protein sequence. This gave me a way to compare possible structural differences between subunits and identify regions for further investigation. These are sequence-based predictions, so I would interpret them together with experimental evidence.",
+      "file": "audio/a1__a1__en__us.mp3",
+      "duration": 27.24
+    },
+    {
+      "id": "a1::a1::en::uk",
+      "part": "a1::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I used PSIPRED to compare the predicted secondary structures of 40 HMW glutenin sequences from wheat and related species, including both x- and y-type subunits. It predicts helix, strand and coil states along a protein sequence. This gave me a way to compare possible structural differences between subunits and identify regions for further investigation. These are sequence-based predictions, so I would interpret them together with experimental evidence.",
+      "file": "audio/a1__a1__en__uk.mp3",
+      "duration": 28.992
+    },
+    {
+      "id": "a1::a1::zh",
+      "part": "a1::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我使用PSIPRED比较了来自小麦及近缘种的40条高分子量谷蛋白序列的预测二级结构，其中包括x型和y型亚基。它预测蛋白序列沿线的螺旋、延伸链和无规则卷曲状态。这让我能够比较亚基之间可能的结构差异，并确定值得进一步研究的区域。这些是基于序列的预测，因此我会结合实验证据来解释。",
+      "file": "audio/a1__a1__zh.mp3",
+      "duration": 26.64
+    },
+    {
+      "id": "a1b::q::en::us",
+      "part": "a1b::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked why both PSIPRED and AlphaFold2:",
+      "file": "audio/a1b__q__en__us.mp3",
+      "duration": 3.144
+    },
+    {
+      "id": "a1b::q::en::uk",
+      "part": "a1b::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked why both PSIPRED and AlphaFold2:",
+      "file": "audio/a1b__q__en__uk.mp3",
+      "duration": 3.36
+    },
+    {
+      "id": "a1b::q::zh",
+      "part": "a1b::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问为什么同时使用PSIPRED和AlphaFold2。",
+      "file": "audio/a1b__q__zh.mp3",
+      "duration": 5.16
+    },
+    {
+      "id": "a1b::a1::en::us",
+      "part": "a1b::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "PSIPRED gives a simpler view of secondary structure along the sequence, while AlphaFold2 provides a candidate three-dimensional arrangement. They offer different views of the same protein. Agreement between predictions can support a hypothesis, but experimental validation is still needed.",
+      "file": "audio/a1b__a1__en__us.mp3",
+      "duration": 16.488
+    },
+    {
+      "id": "a1b::a1::en::uk",
+      "part": "a1b::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "PSIPRED gives a simpler view of secondary structure along the sequence, while AlphaFold2 provides a candidate three-dimensional arrangement. They offer different views of the same protein. Agreement between predictions can support a hypothesis, but experimental validation is still needed.",
+      "file": "audio/a1b__a1__en__uk.mp3",
+      "duration": 17.904
+    },
+    {
+      "id": "a1b::a1::zh",
+      "part": "a1b::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "PSIPRED可以较简明地显示序列沿线的二级结构，AlphaFold2则提供候选的三维空间排列。它们从不同角度描述同一个蛋白。预测结果的一致性可以为假设提供支持，但仍然需要实验验证。",
+      "file": "audio/a1b__a1__zh.mp3",
+      "duration": 16.56
+    },
+    {
+      "id": "a2::q::en::us",
+      "part": "a2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "2. What did you learn from AlphaFold2?",
+      "file": "audio/a2__q__en__us.mp3",
+      "duration": 2.736
+    },
+    {
+      "id": "a2::q::en::uk",
+      "part": "a2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "2. What did you learn from AlphaFold2?",
+      "file": "audio/a2__q__en__uk.mp3",
+      "duration": 3.504
+    },
+    {
+      "id": "a2::q::zh",
+      "part": "a2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你通过AlphaFold2学到了什么？",
+      "file": "audio/a2__q__zh.mp3",
+      "duration": 2.928
+    },
+    {
+      "id": "a2::a1::en::us",
+      "part": "a2::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I used AlphaFold2 to generate candidate structures of HMW glutenin subunits, and AlphaFold2-Multimer to explore possible complexes. I examined the ranked models, their confidence scores and the positions of cysteine residues. The purpose was to identify possible structural features that could guide experiments. A predicted model does not establish the actual disulfide connections or represent the complete gluten network in dough. To test those ideas, I would combine the models with biochemical and spectroscopic measurements.",
+      "file": "audio/a2__a1__en__us.mp3",
+      "duration": 32.352
+    },
+    {
+      "id": "a2::a1::en::uk",
+      "part": "a2::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I used AlphaFold2 to generate candidate structures of HMW glutenin subunits, and AlphaFold2-Multimer to explore possible complexes. I examined the ranked models, their confidence scores and the positions of cysteine residues. The purpose was to identify possible structural features that could guide experiments. A predicted model does not establish the actual disulfide connections or represent the complete gluten network in dough. To test those ideas, I would combine the models with biochemical and spectroscopic measurements.",
+      "file": "audio/a2__a1__en__uk.mp3",
+      "duration": 33.672
+    },
+    {
+      "id": "a2::a1::zh",
+      "part": "a2::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我使用AlphaFold2生成高分子量谷蛋白亚基的候选结构，并用AlphaFold2-Multimer探索可能的复合物。我检查了排序后的模型、置信度评分以及半胱氨酸残基的位置。目的是寻找可以指导实验的潜在结构特征。预测模型不能证明真实的二硫键连接，也不能代表面团中的完整面筋网络。为了检验这些想法，我会把模型与生化和光谱测量结合起来。",
+      "file": "audio/a2__a1__zh.mp3",
+      "duration": 30.024
+    },
+    {
+      "id": "a2b::q::en::us",
+      "part": "a2b::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked about pLDDT and PAE:",
+      "file": "audio/a2b__q__en__us.mp3",
+      "duration": 3.168
+    },
+    {
+      "id": "a2b::q::en::uk",
+      "part": "a2b::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked about pLDDT and PAE:",
+      "file": "audio/a2b__q__en__uk.mp3",
+      "duration": 3.624
+    },
+    {
+      "id": "a2b::q::zh",
+      "part": "a2b::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问pLDDT局部置信度评分和PAE预测对齐误差。",
+      "file": "audio/a2b__q__zh.mp3",
+      "duration": 5.976
+    },
+    {
+      "id": "a2b::a1::en::us",
+      "part": "a2b::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "pLDDT describes confidence in the local structure around each residue. PAE describes uncertainty in the relative positions of different parts of the model. Low-confidence regions should be interpreted cautiously, especially in repetitive or flexible regions.",
+      "file": "audio/a2b__a1__en__us.mp3",
+      "duration": 15.12
+    },
+    {
+      "id": "a2b::a1::en::uk",
+      "part": "a2b::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "pLDDT describes confidence in the local structure around each residue. PAE describes uncertainty in the relative positions of different parts of the model. Low-confidence regions should be interpreted cautiously, especially in repetitive or flexible regions.",
+      "file": "audio/a2b__a1__en__uk.mp3",
+      "duration": 16.464
+    },
+    {
+      "id": "a2b::a1::zh",
+      "part": "a2b::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "pLDDT描述每个残基周围局部结构的预测置信度。PAE描述模型不同部分相对位置的不确定性。低置信度区域应谨慎解释，尤其是重复或柔性区域。",
+      "file": "audio/a2b__a1__zh.mp3",
+      "duration": 14.016
+    },
+    {
+      "id": "a2c::q::en::us",
+      "part": "a2c::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked about MMseqs2 and HHsearch:",
+      "file": "audio/a2c__q__en__us.mp3",
+      "duration": 3.192
+    },
+    {
+      "id": "a2c::q::en::uk",
+      "part": "a2c::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked about MMseqs2 and HHsearch:",
+      "file": "audio/a2c__q__en__uk.mp3",
+      "duration": 3.984
+    },
+    {
+      "id": "a2c::q::zh",
+      "part": "a2c::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问MMseqs2序列搜索工具和HHsearch模板搜索工具。",
+      "file": "audio/a2c__q__zh.mp3",
+      "duration": 6.096
+    },
+    {
+      "id": "a2c::a1::en::us",
+      "part": "a2c::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "MMseqs2 was used to find related sequences and build multiple sequence alignments. HHsearch was used for template searching. These inputs provided information for structure prediction.",
+      "file": "audio/a2c__a1__en__us.mp3",
+      "duration": 10.68
+    },
+    {
+      "id": "a2c::a1::en::uk",
+      "part": "a2c::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "MMseqs2 was used to find related sequences and build multiple sequence alignments. HHsearch was used for template searching. These inputs provided information for structure prediction.",
+      "file": "audio/a2c__a1__en__uk.mp3",
+      "duration": 12.936
+    },
+    {
+      "id": "a2c::a1::zh",
+      "part": "a2c::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "MMseqs2用于寻找相关序列，并建立多序列比对。HHsearch用于模板搜索。这些输入信息为结构预测提供了依据。",
+      "file": "audio/a2c__a1__zh.mp3",
+      "duration": 11.472
+    },
+    {
+      "id": "a2d::q::en::us",
+      "part": "a2d::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked about five cycles:",
+      "file": "audio/a2d__q__en__us.mp3",
+      "duration": 2.544
+    },
+    {
+      "id": "a2d::q::en::uk",
+      "part": "a2d::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked about five cycles:",
+      "file": "audio/a2d__q__en__uk.mp3",
+      "duration": 2.784
+    },
+    {
+      "id": "a2d::q::zh",
+      "part": "a2d::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问五次循环。",
+      "file": "audio/a2d__q__zh.mp3",
+      "duration": 2.448
+    },
+    {
+      "id": "a2d::a1::en::us",
+      "part": "a2d::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Recycling means feeding the predicted information back through the model to refine the prediction. It is different from generating models with different parameter sets or repeating experiments.",
+      "file": "audio/a2d__a1__en__us.mp3",
+      "duration": 10.152
+    },
+    {
+      "id": "a2d::a1::en::uk",
+      "part": "a2d::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Recycling means feeding the predicted information back through the model to refine the prediction. It is different from generating models with different parameter sets or repeating experiments.",
+      "file": "audio/a2d__a1__en__uk.mp3",
+      "duration": 11.088
+    },
+    {
+      "id": "a2d::a1::zh",
+      "part": "a2d::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "循环迭代是指把预测信息重新输入模型，以进一步优化预测。它与使用不同参数组生成模型，或重复进行实验，是不同的概念。",
+      "file": "audio/a2d__a1__zh.mp3",
+      "duration": 12.0
+    },
+    {
+      "id": "a3::q::en::us",
+      "part": "a3::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "3. How did you use CLSM and AngioTool?",
+      "file": "audio/a3__q__en__us.mp3",
+      "duration": 3.24
+    },
+    {
+      "id": "a3::q::en::uk",
+      "part": "a3::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "3. How did you use CLSM and AngioTool?",
+      "file": "audio/a3__q__en__uk.mp3",
+      "duration": 4.104
+    },
+    {
+      "id": "a3::q::zh",
+      "part": "a3::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你是如何使用激光共聚焦显微镜和AngioTool图像分析工具的？",
+      "file": "audio/a3__q__zh.mp3",
+      "duration": 5.856
+    },
+    {
+      "id": "a3::a1::en::us",
+      "part": "a3::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I stained hydrated gluten samples with rhodamine B and observed their microstructure using CLSM. I collected ten images per sample and used AngioTool to quantify junctions, endpoints, branching and the distribution of gaps. This helped describe the network quantitatively, alongside the original images. For reliable comparisons, staining, imaging and analysis settings need to be consistent. These image measurements describe network morphology, and rheological or baking measurements are needed to connect that morphology with function.",
+      "file": "audio/a3__a1__en__us.mp3",
+      "duration": 32.04
+    },
+    {
+      "id": "a3::a1::en::uk",
+      "part": "a3::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I stained hydrated gluten samples with rhodamine B and observed their microstructure using CLSM. I collected ten images per sample and used AngioTool to quantify junctions, endpoints, branching and the distribution of gaps. This helped describe the network quantitatively, alongside the original images. For reliable comparisons, staining, imaging and analysis settings need to be consistent. These image measurements describe network morphology, and rheological or baking measurements are needed to connect that morphology with function.",
+      "file": "audio/a3__a1__en__uk.mp3",
+      "duration": 34.176
+    },
+    {
+      "id": "a3::a1::zh",
+      "part": "a3::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我用罗丹明B对水合面筋样品染色，并通过激光共聚焦显微镜观察其微观结构。每个样品采集十张图像，再使用AngioTool定量分析结点、端点、分支及空隙分布。结合原始图像，这有助于定量描述面筋网络。为了确保比较可靠，染色、成像和分析设置需要保持一致。这些图像指标描述的是网络形态；要将形态与功能联系起来，还需要流变或烘焙测量。",
+      "file": "audio/a3__a1__zh.mp3",
+      "duration": 32.784
+    },
+    {
+      "id": "a3b::q::en::us",
+      "part": "a3b::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked about lacunarity:",
+      "file": "audio/a3b__q__en__us.mp3",
+      "duration": 2.184
+    },
+    {
+      "id": "a3b::q::en::uk",
+      "part": "a3b::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked about lacunarity:",
+      "file": "audio/a3b__q__en__uk.mp3",
+      "duration": 2.496
+    },
+    {
+      "id": "a3b::q::zh",
+      "part": "a3b::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问空隙不均匀性指标。",
+      "file": "audio/a3b__q__zh.mp3",
+      "duration": 3.576
+    },
+    {
+      "id": "a3b::a1::en::us",
+      "part": "a3b::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Lacunarity describes how unevenly gaps are distributed in the image. It is useful for comparing network organization, but it should be interpreted alongside junction density, endpoints and the original images.",
+      "file": "audio/a3b__a1__en__us.mp3",
+      "duration": 12.312
+    },
+    {
+      "id": "a3b::a1::en::uk",
+      "part": "a3b::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Lacunarity describes how unevenly gaps are distributed in the image. It is useful for comparing network organization, but it should be interpreted alongside junction density, endpoints and the original images.",
+      "file": "audio/a3b__a1__en__uk.mp3",
+      "duration": 13.368
+    },
+    {
+      "id": "a3b::a1::zh",
+      "part": "a3b::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "空隙不均匀性描述图像中的空隙分布有多不均匀。它可用于比较网络组织，但应结合结点密度、端点和原始图像一起解释。",
+      "file": "audio/a3b__a1__zh.mp3",
+      "duration": 11.736
+    },
+    {
+      "id": "a3c::q::en::us",
+      "part": "a3c::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked how to ensure reliable image analysis:",
+      "file": "audio/a3c__q__en__us.mp3",
+      "duration": 3.432
+    },
+    {
+      "id": "a3c::q::en::uk",
+      "part": "a3c::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked how to ensure reliable image analysis:",
+      "file": "audio/a3c__q__en__uk.mp3",
+      "duration": 3.696
+    },
+    {
+      "id": "a3c::q::zh",
+      "part": "a3c::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问如何确保图像分析可靠。",
+      "file": "audio/a3c__q__zh.mp3",
+      "duration": 3.936
+    },
+    {
+      "id": "a3c::a1::en::us",
+      "part": "a3c::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I would use a defined field-sampling procedure, keep the analysis settings consistent, and check the segmentation against the original images. Images from one sample are subsamples, so independent sample preparation is needed for biological replication.",
+      "file": "audio/a3c__a1__en__us.mp3",
+      "duration": 14.784
+    },
+    {
+      "id": "a3c::a1::en::uk",
+      "part": "a3c::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I would use a defined field-sampling procedure, keep the analysis settings consistent, and check the segmentation against the original images. Images from one sample are subsamples, so independent sample preparation is needed for biological replication.",
+      "file": "audio/a3c__a1__en__uk.mp3",
+      "duration": 15.528
+    },
+    {
+      "id": "a3c::a1::zh",
+      "part": "a3c::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我会采用明确的视野取样流程，保持分析设置一致，并将分割结果与原始图像核对。同一样品的多张图像属于子样本，因此要形成生物学重复，需要独立制备样品。",
+      "file": "audio/a3c__a1__zh.mp3",
+      "duration": 14.952
+    },
+    {
+      "id": "a4::q::en::us",
+      "part": "a4::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "4. What did FTIR tell you?",
+      "file": "audio/a4__q__en__us.mp3",
+      "duration": 2.304
+    },
+    {
+      "id": "a4::q::en::uk",
+      "part": "a4::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "4. What did FTIR tell you?",
+      "file": "audio/a4__q__en__uk.mp3",
+      "duration": 3.288
+    },
+    {
+      "id": "a4::q::zh",
+      "part": "a4::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "傅里叶变换红外光谱告诉了你什么？",
+      "file": "audio/a4__q__zh.mp3",
+      "duration": 3.624
+    },
+    {
+      "id": "a4::a1::en::us",
+      "part": "a4::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I used FTIR to examine the protein Amide I region, which is sensitive to secondary structure. By fitting the overlapping bands, I estimated the relative contributions of structures such as alpha-helices and beta-sheets. I repeated the measurements three times per sample. These estimates helped compare gluten samples, but they depend on sample preparation, band assignments and the fitting procedure. I would compare them with Raman results and network observations to develop a more complete interpretation.",
+      "file": "audio/a4__a1__en__us.mp3",
+      "duration": 29.28
+    },
+    {
+      "id": "a4::a1::en::uk",
+      "part": "a4::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I used FTIR to examine the protein Amide I region, which is sensitive to secondary structure. By fitting the overlapping bands, I estimated the relative contributions of structures such as alpha-helices and beta-sheets. I repeated the measurements three times per sample. These estimates helped compare gluten samples, but they depend on sample preparation, band assignments and the fitting procedure. I would compare them with Raman results and network observations to develop a more complete interpretation.",
+      "file": "audio/a4__a1__en__uk.mp3",
+      "duration": 31.488
+    },
+    {
+      "id": "a4::a1::zh",
+      "part": "a4::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我使用傅里叶变换红外光谱考察蛋白的酰胺I区，该区域对二级结构敏感。通过拟合重叠谱带，我估计了α-螺旋、β-折叠等结构的相对贡献。每个样品重复测量三次。这些估计有助于比较面筋样品，但会受到样品制备、谱带归属和拟合流程的影响。我会把它们与拉曼结果和网络观察进行比较，形成更完整的解释。",
+      "file": "audio/a4__a1__zh.mp3",
+      "duration": 29.976
+    },
+    {
+      "id": "a4b::q::en::us",
+      "part": "a4b::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked about settings:",
+      "file": "audio/a4b__q__en__us.mp3",
+      "duration": 2.184
+    },
+    {
+      "id": "a4b::q::en::uk",
+      "part": "a4b::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked about settings:",
+      "file": "audio/a4b__q__en__uk.mp3",
+      "duration": 2.4
+    },
+    {
+      "id": "a4b::q::zh",
+      "part": "a4b::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问仪器设置。",
+      "file": "audio/a4b__q__zh.mp3",
+      "duration": 2.496
+    },
+    {
+      "id": "a4b::a1::en::us",
+      "part": "a4b::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I used a Nicolet iS10 spectrometer, collected spectra from 400 to 4,000 inverse centimeters at a resolution of four inverse centimeters, and processed the data using OMNIC.",
+      "file": "audio/a4b__a1__en__us.mp3",
+      "duration": 11.016
+    },
+    {
+      "id": "a4b::a1::en::uk",
+      "part": "a4b::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I used a Nicolet iS10 spectrometer, collected spectra from 400 to 4,000 inverse centimeters at a resolution of four inverse centimeters, and processed the data using OMNIC.",
+      "file": "audio/a4b__a1__en__uk.mp3",
+      "duration": 11.256
+    },
+    {
+      "id": "a4b::a1::zh",
+      "part": "a4b::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我使用Nicolet iS10光谱仪，在400至4000 cm⁻¹范围内采集光谱，分辨率为4 cm⁻¹，并使用OMNIC软件处理数据。",
+      "file": "audio/a4b__a1__zh.mp3",
+      "duration": 11.184
+    },
+    {
+      "id": "a5::q::en::us",
+      "part": "a5::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "5. Why did you also use Raman spectroscopy?",
+      "file": "audio/a5__q__en__us.mp3",
+      "duration": 3.408
+    },
+    {
+      "id": "a5::q::en::uk",
+      "part": "a5::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "5. Why did you also use Raman spectroscopy?",
+      "file": "audio/a5__q__en__uk.mp3",
+      "duration": 4.152
+    },
+    {
+      "id": "a5::q::zh",
+      "part": "a5::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你为什么还使用拉曼光谱？",
+      "file": "audio/a5__q__zh.mp3",
+      "duration": 2.688
+    },
+    {
+      "id": "a5::a1::en::us",
+      "part": "a5::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Raman provided complementary information about gluten structure. I used Amide I analysis to estimate secondary structure and examined selected side-chain bands. The S–S-related signal provided information about disulfide conformations, while tryptophan and tyrosine bands reflected their local environments. I measured at least three different points per sample to capture spatial variation. Comparing these observations with FTIR and CLSM helped me examine molecular changes alongside network morphology.",
+      "file": "audio/a5__a1__en__us.mp3",
+      "duration": 30.816
+    },
+    {
+      "id": "a5::a1::en::uk",
+      "part": "a5::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Raman provided complementary information about gluten structure. I used Amide I analysis to estimate secondary structure and examined selected side-chain bands. The S–S-related signal provided information about disulfide conformations, while tryptophan and tyrosine bands reflected their local environments. I measured at least three different points per sample to capture spatial variation. Comparing these observations with FTIR and CLSM helped me examine molecular changes alongside network morphology.",
+      "file": "audio/a5__a1__en__uk.mp3",
+      "duration": 32.544
+    },
+    {
+      "id": "a5::a1::zh",
+      "part": "a5::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "拉曼光谱为面筋结构提供了互补的信息。我用酰胺I分析估计二级结构，并考察了选定的侧链谱带。与二硫键相关的信号提供了二硫键构象信息，色氨酸和酪氨酸谱带则反映它们的局部环境。每个样品至少测量三个不同位置，以考察空间差异。把这些观察与傅里叶变换红外光谱和激光共聚焦显微镜结果比较，有助于我结合网络形态考察分子变化。",
+      "file": "audio/a5__a1__zh.mp3",
+      "duration": 31.656
+    },
+    {
+      "id": "a5b::q::en::us",
+      "part": "a5b::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "If asked about the acquisition and processing:",
+      "file": "audio/a5b__q__en__us.mp3",
+      "duration": 3.36
+    },
+    {
+      "id": "a5b::q::en::uk",
+      "part": "a5b::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "If asked about the acquisition and processing:",
+      "file": "audio/a5b__q__en__uk.mp3",
+      "duration": 3.264
+    },
+    {
+      "id": "a5b::q::zh",
+      "part": "a5b::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "如果老师问光谱采集和处理流程。",
+      "file": "audio/a5b__q__zh.mp3",
+      "duration": 3.96
+    },
+    {
+      "id": "a5b::a1::en::us",
+      "part": "a5b::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I used a HORIBA XploRA PLUS with a 50-times objective and 785-nanometer excitation. Spectra were collected for 60 seconds at each point. I applied baseline correction and Savitzky–Golay smoothing, and used the second derivative to help identify components for Amide I fitting.",
+      "file": "audio/a5b__a1__en__us.mp3",
+      "duration": 18.408
+    },
+    {
+      "id": "a5b::a1::en::uk",
+      "part": "a5b::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I used a HORIBA XploRA PLUS with a 50-times objective and 785-nanometer excitation. Spectra were collected for 60 seconds at each point. I applied baseline correction and Savitzky–Golay smoothing, and used the second derivative to help identify components for Amide I fitting.",
+      "file": "audio/a5b__a1__en__uk.mp3",
+      "duration": 19.368
+    },
+    {
+      "id": "a5b::a1::zh",
+      "part": "a5b::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我使用HORIBA XploRA PLUS仪器，配备50倍物镜和785纳米激发光。每个位置的光谱采集时间为60秒。我进行了基线校正和Savitzky–Golay平滑处理，并使用二阶导数帮助识别酰胺I拟合中的组分。",
+      "file": "audio/a5b__a1__zh.mp3",
+      "duration": 18.96
+    },
+    {
+      "id": "a6::q::en::us",
+      "part": "a6::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "6. Can Raman measure bond strength directly?",
+      "file": "audio/a6__q__en__us.mp3",
+      "duration": 3.216
+    },
+    {
+      "id": "a6::q::en::uk",
+      "part": "a6::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "6. Can Raman measure bond strength directly?",
+      "file": "audio/a6__q__en__uk.mp3",
+      "duration": 3.6
+    },
+    {
+      "id": "a6::q::zh",
+      "part": "a6::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "拉曼光谱可以直接测量化学键强度吗？",
+      "file": "audio/a6__q__zh.mp3",
+      "duration": 4.08
+    },
+    {
+      "id": "a6::a1::en::us",
+      "part": "a6::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I would interpret those bands as indicators of conformation and local molecular environments. The S–S-related signal does not directly quantify the number or strength of intermolecular disulfide bonds. The tryptophan band reflects its local environment, and the tyrosine doublet is sensitive to hydrogen bonding around the phenolic group. To make a stronger claim about crosslinking, I would add thiol or disulfide measurements and protein polymer analysis.",
+      "file": "audio/a6__a1__en__us.mp3",
+      "duration": 26.976
+    },
+    {
+      "id": "a6::a1::en::uk",
+      "part": "a6::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I would interpret those bands as indicators of conformation and local molecular environments. The S–S-related signal does not directly quantify the number or strength of intermolecular disulfide bonds. The tryptophan band reflects its local environment, and the tyrosine doublet is sensitive to hydrogen bonding around the phenolic group. To make a stronger claim about crosslinking, I would add thiol or disulfide measurements and protein polymer analysis.",
+      "file": "audio/a6__a1__en__uk.mp3",
+      "duration": 27.312
+    },
+    {
+      "id": "a6::a1::zh",
+      "part": "a6::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我会将这些谱带解释为构象和局部分子环境的指标。与二硫键相关的信号不能直接定量测量分子间二硫键的数量或强度。色氨酸谱带反映其局部环境，酪氨酸双峰则对酚羟基周围的氢键环境敏感。如果要更有力地解释交联，我会增加巯基或二硫键测量，以及蛋白聚合物分析。",
+      "file": "audio/a6__a1__zh.mp3",
+      "duration": 24.24
+    },
+    {
+      "id": "a7::q::en::us",
+      "part": "a7::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "7. How do you connect structural observations with food quality?",
+      "file": "audio/a7__q__en__us.mp3",
+      "duration": 4.152
+    },
+    {
+      "id": "a7::q::en::uk",
+      "part": "a7::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "7. How do you connect structural observations with food quality?",
+      "file": "audio/a7__q__en__uk.mp3",
+      "duration": 4.704
+    },
+    {
+      "id": "a7::q::zh",
+      "part": "a7::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你如何将结构观察与食品品质联系起来？",
+      "file": "audio/a7__q__zh.mp3",
+      "duration": 4.224
+    },
+    {
+      "id": "a7::a1::en::us",
+      "part": "a7::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "Structural measurements help explain how the gluten network is organized. To relate that organization to quality, I would measure structure and function on linked samples. For bread, I would focus on dough rheology, gas retention, specific loaf volume and crumb firmness. I would then test whether the structural differences are associated with these outcomes under controlled conditions. Protein composition, damaged starch and fiber also need to be considered when interpreting the relationship.",
+      "file": "audio/a7__a1__en__us.mp3",
+      "duration": 27.984
+    },
+    {
+      "id": "a7::a1::en::uk",
+      "part": "a7::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "Structural measurements help explain how the gluten network is organized. To relate that organization to quality, I would measure structure and function on linked samples. For bread, I would focus on dough rheology, gas retention, specific loaf volume and crumb firmness. I would then test whether the structural differences are associated with these outcomes under controlled conditions. Protein composition, damaged starch and fiber also need to be considered when interpreting the relationship.",
+      "file": "audio/a7__a1__en__uk.mp3",
+      "duration": 30.48
+    },
+    {
+      "id": "a7::a1::zh",
+      "part": "a7::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "结构测量有助于解释面筋网络如何组织。为了将这种组织方式与品质联系起来，我会在相互对应的样品上测量结构和功能。对于面包，我会重点关注面团流变、持气能力、面包比容和面包芯硬度。随后，在受控条件下检验结构差异是否与这些结果相关。解释这种关系时，还需要考虑蛋白组成、损伤淀粉和纤维。",
+      "file": "audio/a7__a1__zh.mp3",
+      "duration": 30.984
+    },
+    {
+      "id": "a8::q::en::us",
+      "part": "a8::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "8. What were your main results?",
+      "file": "audio/a8__q__en__us.mp3",
+      "duration": 2.424
+    },
+    {
+      "id": "a8::q::en::uk",
+      "part": "a8::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "8. What were your main results?",
+      "file": "audio/a8__q__en__uk.mp3",
+      "duration": 2.976
+    },
+    {
+      "id": "a8::q::zh",
+      "part": "a8::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你的主要结果是什么？",
+      "file": "audio/a8__q__zh.mp3",
+      "duration": 2.496
+    },
+    {
+      "id": "a8::a1::en::us",
+      "part": "a8::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "The main observation was [a verified difference in the samples]. This was reflected in [the relevant image or spectral measurements]. It suggested [a cautious structural interpretation]. I would connect it with [the measured functional or product outcome], while considering the other flour components.",
+      "file": "audio/a8__a1__en__us.mp3",
+      "duration": 16.728
+    },
+    {
+      "id": "a8::a1::en::uk",
+      "part": "a8::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "The main observation was [a verified difference in the samples]. This was reflected in [the relevant image or spectral measurements]. It suggested [a cautious structural interpretation]. I would connect it with [the measured functional or product outcome], while considering the other flour components.",
+      "file": "audio/a8__a1__en__uk.mp3",
+      "duration": 19.008
+    },
+    {
+      "id": "a8::a1::zh",
+      "part": "a8::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "主要观察结果是[样品中已经核实的差异]。这体现在[相关图像或光谱测量]中。它提示了[审慎的结构解释]。我会把它与[已测量的功能或产品结果]联系起来，同时考虑其他面粉组分。",
+      "file": "audio/a8__a1__zh.mp3",
+      "duration": 18.768
+    },
+    {
+      "id": "b1::q::en::us",
+      "part": "b1::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "1. How would you study gluten structure and water absorption?",
+      "file": "audio/b1__q__en__us.mp3",
+      "duration": 3.936
+    },
+    {
+      "id": "b1::q::en::uk",
+      "part": "b1::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "1. How would you study gluten structure and water absorption?",
+      "file": "audio/b1__q__en__uk.mp3",
+      "duration": 4.416
+    },
+    {
+      "id": "b1::q::zh",
+      "part": "b1::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你会如何研究面筋结构与吸水能力？",
+      "file": "audio/b1__q__zh.mp3",
+      "duration": 3.936
+    },
+    {
+      "id": "b1::a1::en::us",
+      "part": "b1::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "My question would be whether gluten conformation and polymer organization help explain water absorption after controlling for damaged starch and fiber. I would begin with contrasting protein materials and, where feasible, compare them in a common starch and fiber background. I would combine FTIR, Raman and CLSM measurements with Farinograph and protein polymer analysis. Water-mobility measurements could provide additional evidence if the equipment is available. This would help separate protein-related effects from the contributions of other flour components.",
+      "file": "audio/b1__a1__en__us.mp3",
+      "duration": 31.728
+    },
+    {
+      "id": "b1::a1::en::uk",
+      "part": "b1::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "My question would be whether gluten conformation and polymer organization help explain water absorption after controlling for damaged starch and fiber. I would begin with contrasting protein materials and, where feasible, compare them in a common starch and fiber background. I would combine FTIR, Raman and CLSM measurements with Farinograph and protein polymer analysis. Water-mobility measurements could provide additional evidence if the equipment is available. This would help separate protein-related effects from the contributions of other flour components.",
+      "file": "audio/b1__a1__en__uk.mp3",
+      "duration": 33.864
+    },
+    {
+      "id": "b1::a1::zh",
+      "part": "b1::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我的问题是，在控制损伤淀粉和纤维的影响后，面筋构象与聚合物组织是否有助于解释吸水能力。我会从蛋白特征不同的材料入手，并在可行时，将它们放在相同的淀粉和纤维背景中比较。我会结合傅里叶变换红外光谱、拉曼光谱和激光共聚焦显微镜测量，同时使用粉质仪和蛋白聚合物分析。如果有相应设备，水分流动性测量可以提供额外证据。这有助于区分蛋白相关效应与其他面粉组分的贡献。",
+      "file": "audio/b1__a1__zh.mp3",
+      "duration": 35.616
+    },
+    {
+      "id": "b2::q::en::us",
+      "part": "b2::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "2. How would you explain the SRF–RRF bread-quality difference?",
+      "file": "audio/b2__q__en__us.mp3",
+      "duration": 4.536
+    },
+    {
+      "id": "b2::q::en::uk",
+      "part": "b2::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "2. How would you explain the SRF–RRF bread-quality difference?",
+      "file": "audio/b2__q__en__uk.mp3",
+      "duration": 5.232
+    },
+    {
+      "id": "b2::q::zh",
+      "part": "b2::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你会如何解释石磨精制面粉与辊磨精制面粉的面包品质差异？",
+      "file": "audio/b2__q__zh.mp3",
+      "duration": 6.048
+    },
+    {
+      "id": "b2::a1::en::us",
+      "part": "b2::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I would investigate whether differences in network development during mixing and proofing help explain the difference in bread performance. I would compare stone-milled and roller-milled refined flours from the same cultivar, using independent milling batches. I would test both equal water addition and flour-specific optimized water addition. At defined processing stages, I would measure network morphology using CLSM and molecular changes using FTIR and Raman. I would then relate those measurements to gas retention, specific loaf volume and crumb firmness.",
+      "file": "audio/b2__a1__en__us.mp3",
+      "duration": 31.104
+    },
+    {
+      "id": "b2::a1::en::uk",
+      "part": "b2::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I would investigate whether differences in network development during mixing and proofing help explain the difference in bread performance. I would compare stone-milled and roller-milled refined flours from the same cultivar, using independent milling batches. I would test both equal water addition and flour-specific optimized water addition. At defined processing stages, I would measure network morphology using CLSM and molecular changes using FTIR and Raman. I would then relate those measurements to gas retention, specific loaf volume and crumb firmness.",
+      "file": "audio/b2__a1__en__uk.mp3",
+      "duration": 34.056
+    },
+    {
+      "id": "b2::a1::zh",
+      "part": "b2::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我会研究混合与醒发过程中网络形成的差异，是否有助于解释面包表现的差异。我会使用独立制粉批次，比较同一品种的石磨精制面粉和辊磨精制面粉。我会同时考察相同加水量，以及针对各面粉分别优化的加水量。在明确的加工阶段，我会用激光共聚焦显微镜测量网络形态，并用傅里叶变换红外光谱和拉曼光谱考察分子变化。随后，将这些测量与持气能力、面包比容和面包芯硬度联系起来。",
+      "file": "audio/b2__a1__zh.mp3",
+      "duration": 36.696
+    },
+    {
+      "id": "b3::q::en::us",
+      "part": "b3::q::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "3. How would you study bran particle size and prehydration?",
+      "file": "audio/b3__q__en__us.mp3",
+      "duration": 4.176
+    },
+    {
+      "id": "b3::q::en::uk",
+      "part": "b3::q::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "3. How would you study bran particle size and prehydration?",
+      "file": "audio/b3__q__en__uk.mp3",
+      "duration": 4.752
+    },
+    {
+      "id": "b3::q::zh",
+      "part": "b3::q::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "你会如何研究麸皮粒径与预水合？",
+      "file": "audio/b3__q__zh.mp3",
+      "duration": 3.816
+    },
+    {
+      "id": "b3::a1::en::us",
+      "part": "b3::a1::en",
+      "lang": "en",
+      "accent": "us",
+      "voice": "en-US-AndrewNeural",
+      "text": "I would test whether bran particle size and prehydration affect gluten network formation while retaining fiber. I would add the same amount of bran to a common flour background and vary particle size and prehydration separately. Total water addition would remain controlled, so that prehydration is not confused with simply adding more water. I would use CLSM and spectroscopy to examine the network, and baking tests to evaluate specific loaf volume and firmness. I would also measure fiber in the final product.",
+      "file": "audio/b3__a1__en__us.mp3",
+      "duration": 29.712
+    },
+    {
+      "id": "b3::a1::en::uk",
+      "part": "b3::a1::en",
+      "lang": "en",
+      "accent": "uk",
+      "voice": "en-GB-RyanNeural",
+      "text": "I would test whether bran particle size and prehydration affect gluten network formation while retaining fiber. I would add the same amount of bran to a common flour background and vary particle size and prehydration separately. Total water addition would remain controlled, so that prehydration is not confused with simply adding more water. I would use CLSM and spectroscopy to examine the network, and baking tests to evaluate specific loaf volume and firmness. I would also measure fiber in the final product.",
+      "file": "audio/b3__a1__en__uk.mp3",
+      "duration": 31.8
+    },
+    {
+      "id": "b3::a1::zh",
+      "part": "b3::a1::zh",
+      "lang": "zh",
+      "accent": "zh",
+      "voice": "zh-CN-YunxiNeural",
+      "text": "我会检验麸皮粒径和预水合是否能在保留纤维的同时影响面筋网络形成。我会在相同面粉背景中加入等量麸皮，并分别改变粒径和预水合条件。总加水量保持受控，避免将预水合效应与单纯增加水量混淆。我会使用激光共聚焦显微镜和光谱考察网络，再通过烘焙试验评价面包比容和硬度。我也会测量终产品中的纤维含量。",
+      "file": "audio/b3__a1__zh.mp3",
+      "duration": 30.72
+    }
+  ]
+}
