@@ -1,4 +1,4 @@
-# Shahidul Islam 博士面试练习
+# 博士面试练习
 
 Junwei Zhang 的英文面试练习页。静态文件，可直接放到 GitHub Pages 项目站点。
 
