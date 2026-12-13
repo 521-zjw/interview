@@ -57,8 +57,8 @@ window.STUDY = {
           "hint": "",
           "kind": "phrase",
           "question": {
-            "en": "Thank you for meeting with me, Professor Islam. I’ve prepared a short presentation about my research experience and some ideas related to your work on wheat quality. Would it be okay if I shared my screen and walked you through it? It should take about 15 minutes. Please feel free to ask questions at any point.",
-            "zh": "感谢您与我见面，Islam教授。我准备了一份简短的演示，介绍我的科研经历，以及一些与您小麦品质研究相关的想法。我可以共享屏幕，带您看一下吗？大约需要15分钟。您可以随时提问。"
+            "en": "Thank you for meeting with me. I’ve prepared a short presentation about my research experience and some ideas related to your work on wheat quality. Would it be okay if I shared my screen and walked you through it? It should take about 15 minutes. Please feel free to ask questions at any point.",
+            "zh": "感谢您与我见面。我准备了一份简短的演示，介绍我的科研经历，以及一些与您小麦品质研究相关的想法。我可以共享屏幕，带您看一下吗？大约需要15分钟。您可以随时提问。"
           },
           "answers": [],
           "notes": [
@@ -274,8 +274,8 @@ window.STUDY = {
             {
               "id": "a1",
               "label": "准备稿",
-              "en": "Thank you for taking the time to meet with me, Dr. Islam. I completed my master's degree in Genetics at Capital Normal University in 2022. My research focused on wheat storage proteins and their effects on gluten properties and breadmaking quality. I was a co-first author of our study on the 1Ax1 glutenin subunit, and I carried out all of the experimental work. I also worked on wheat proteomics and starch-related projects. After a research assistant position at Peking University, I have been teaching biology and physics to middle-school students on a part-time basis since 2023. I am now looking for a PhD opportunity in cereal science and food quality, ideally starting in 2027.",
-              "zh": "感谢您抽出时间与我交流，Islam博士。我于2022年在首都师范大学获得遗传学硕士学位。我的研究主要关注小麦贮藏蛋白及其对面筋性质和面包制作品质的影响。在关于1Ax1谷蛋白亚基的研究中，我是共同第一作者，并完成了全部实验工作。我也参与过小麦蛋白组和淀粉相关项目。在北京大学担任研究助理之后，我自2023年以来一直兼职给初中学生教生物和物理。我现在希望获得谷物科学和食品品质方向的博士研究机会，理想情况下于2027年开始。"
+              "en": "Thank you for taking the time to meet with me. I completed my master's degree in Genetics at Capital Normal University in 2022. My research focused on wheat storage proteins and their effects on gluten properties and breadmaking quality. I was a co-first author of our study on the 1Ax1 glutenin subunit, and I carried out all of the experimental work. I also worked on wheat proteomics and starch-related projects. After a research assistant position at Peking University, I have been teaching biology and physics to middle-school students on a part-time basis since 2023. I am now looking for a PhD opportunity in cereal science and food quality, ideally starting in 2027.",
+              "zh": "感谢您抽出时间与我交流。我于2022年在首都师范大学获得遗传学硕士学位。我的研究主要关注小麦贮藏蛋白及其对面筋性质和面包制作品质的影响。在关于1Ax1谷蛋白亚基的研究中，我是共同第一作者，并完成了全部实验工作。我也参与过小麦蛋白组和淀粉相关项目。在北京大学担任研究助理之后，我自2023年以来一直兼职给初中学生教生物和物理。我现在希望获得谷物科学和食品品质方向的博士研究机会，理想情况下于2027年开始。"
             }
           ],
           "notes": [
@@ -812,8 +812,8 @@ window.STUDY = {
           "hint": "",
           "kind": "phrase",
           "question": {
-            "en": "Good morning, Dr. Islam. Thank you for meeting with me. Can you hear me clearly?",
-            "zh": "早上好，Islam博士。感谢您与我见面。您能清楚地听到我的声音吗？"
+            "en": "Good morning. Thank you for meeting with me. Can you hear me clearly?",
+            "zh": "早上好。感谢您与我见面。您能清楚地听到我的声音吗？"
           },
           "answers": [],
           "notes": []
@@ -877,8 +877,8 @@ window.STUDY = {
           "hint": "",
           "kind": "phrase",
           "question": {
-            "en": "Thank you for the discussion, Dr. Islam. It helped me understand the direction of your group. I would be very interested in exploring a PhD opportunity for 2027. Please let me know if there are any additional materials I should provide.",
-            "zh": "感谢您的交流，Islam博士。这帮助我理解了您课题组的研究方向。我很希望进一步探讨2027年的博士机会。如果还需要我提供其他材料，请告诉我。"
+            "en": "Thank you for the discussion. It helped me understand the direction of your group. I would be very interested in exploring a PhD opportunity for 2027. Please let me know if there are any additional materials I should provide.",
+            "zh": "感谢您的交流。这帮助我理解了您课题组的研究方向。我很希望进一步探讨2027年的博士机会。如果还需要我提供其他材料，请告诉我。"
           },
           "answers": [],
           "notes": []
